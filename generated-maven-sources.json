@@ -1,0 +1,2298 @@
+[
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/ch/poole/OpeningHoursParser/0.29.0/OpeningHoursParser-0.29.0-sources.jar",
+        "sha256": "66a8530d9c380c05b539e1773bc45195a0ff1ea19a3393c3bd9cad331ad7b7f8",
+        "dest": "offline-repo/ch/poole/OpeningHoursParser/0.29.0",
+        "dest-filename": "OpeningHoursParser-0.29.0-sources.jar"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/ch/poole/OpeningHoursParser/0.29.0/OpeningHoursParser-0.29.0.jar",
+        "sha256": "5ed560bc4dbbeb24924e729696513dceccbe9176d927d5ca2a0138f00e9e475a",
+        "dest": "offline-repo/ch/poole/OpeningHoursParser/0.29.0",
+        "dest-filename": "OpeningHoursParser-0.29.0.jar"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/ch/poole/OpeningHoursParser/0.29.0/OpeningHoursParser-0.29.0.pom",
+        "sha256": "19c2a417d28bc50f53bbe43db806e72377ee35f1e63ed417ed4bc81c7528ecdd",
+        "dest": "offline-repo/ch/poole/OpeningHoursParser/0.29.0",
+        "dest-filename": "OpeningHoursParser-0.29.0.pom"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/com/adobe/xmp/xmpcore/6.1.11/xmpcore-6.1.11.jar",
+        "sha256": "8f7033c579b99fa0d9d6ddcb9448875b5e4b577c350002278ce46997d678b737",
+        "dest": "offline-repo/com/adobe/xmp/xmpcore/6.1.11",
+        "dest-filename": "xmpcore-6.1.11.jar"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/com/adobe/xmp/xmpcore/6.1.11/xmpcore-6.1.11.pom",
+        "sha256": "719118182102c2533e92a2f67c03510264e6160571a738ac863e75712417323d",
+        "dest": "offline-repo/com/adobe/xmp/xmpcore/6.1.11",
+        "dest-filename": "xmpcore-6.1.11.pom"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/com/drewnoakes/metadata-extractor/2.19.0/metadata-extractor-2.19.0-sources.jar",
+        "sha256": "e1e1494b08e90da072d0c90ce3f807b181e3f0a1f0f464c11ec637612ae8eff1",
+        "dest": "offline-repo/com/drewnoakes/metadata-extractor/2.19.0",
+        "dest-filename": "metadata-extractor-2.19.0-sources.jar"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/com/drewnoakes/metadata-extractor/2.19.0/metadata-extractor-2.19.0.jar",
+        "sha256": "e51bb454ed08ea2bfcc3ad147d088ad1aa73a999e0072563f8ae50021a2fcadb",
+        "dest": "offline-repo/com/drewnoakes/metadata-extractor/2.19.0",
+        "dest-filename": "metadata-extractor-2.19.0.jar"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/com/drewnoakes/metadata-extractor/2.19.0/metadata-extractor-2.19.0.pom",
+        "sha256": "7ea5c3c4fb65d84441bdeda832c0e9ae04e8a33bab11caf827ab4e597b63b2ed",
+        "dest": "offline-repo/com/drewnoakes/metadata-extractor/2.19.0",
+        "dest-filename": "metadata-extractor-2.19.0.pom"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/com/ethlo/time/itu/1.14.0/itu-1.14.0.jar",
+        "sha256": "5cf40ab0cc77828ab2b875b1f3ecd71c8295d7721933476abc2e08fddcea164a",
+        "dest": "offline-repo/com/ethlo/time/itu/1.14.0",
+        "dest-filename": "itu-1.14.0.jar"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/com/ethlo/time/itu/1.14.0/itu-1.14.0.pom",
+        "sha256": "0d5ae0bec09495529c63cc8a6c13253870686832a4e3b206c138165035ae4bc5",
+        "dest": "offline-repo/com/ethlo/time/itu/1.14.0",
+        "dest-filename": "itu-1.14.0.pom"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/com/fasterxml/jackson/core/jackson-annotations/2.20/jackson-annotations-2.20.jar",
+        "sha256": "959a2ffb2d591436f51f183c6a521fc89347912f711bf0cae008cdf045d95319",
+        "dest": "offline-repo/com/fasterxml/jackson/core/jackson-annotations/2.20",
+        "dest-filename": "jackson-annotations-2.20.jar"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/com/fasterxml/jackson/core/jackson-annotations/2.20/jackson-annotations-2.20.pom",
+        "sha256": "4d740c4478dd08d089ecdc6d063228a55a11a7e8e497da4338f872f8115794a4",
+        "dest": "offline-repo/com/fasterxml/jackson/core/jackson-annotations/2.20",
+        "dest-filename": "jackson-annotations-2.20.pom"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/com/fasterxml/jackson/core/jackson-core/2.20.1/jackson-core-2.20.1.jar",
+        "sha256": "ffab4d957daa2796cf24cb66d0b78a7090f1bcbe17c3a4578f09affaaf137089",
+        "dest": "offline-repo/com/fasterxml/jackson/core/jackson-core/2.20.1",
+        "dest-filename": "jackson-core-2.20.1.jar"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/com/fasterxml/jackson/core/jackson-core/2.20.1/jackson-core-2.20.1.pom",
+        "sha256": "16e049ab248f82aa6cb048f04d52ef3ee1f54c80da1d263af24fbe50cf6e797e",
+        "dest": "offline-repo/com/fasterxml/jackson/core/jackson-core/2.20.1",
+        "dest-filename": "jackson-core-2.20.1.pom"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/com/fasterxml/jackson/core/jackson-databind/2.20.1/jackson-databind-2.20.1.jar",
+        "sha256": "34bbeb4526fff4f8565b12106bf85a6afcbae858966d489b54214ac46b2e26e8",
+        "dest": "offline-repo/com/fasterxml/jackson/core/jackson-databind/2.20.1",
+        "dest-filename": "jackson-databind-2.20.1.jar"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/com/fasterxml/jackson/core/jackson-databind/2.20.1/jackson-databind-2.20.1.pom",
+        "sha256": "bcfdf278253232b683ab51de2dcbc8f98f20f47738c111ecfd2c85c41b131cec",
+        "dest": "offline-repo/com/fasterxml/jackson/core/jackson-databind/2.20.1",
+        "dest-filename": "jackson-databind-2.20.1.pom"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/com/fasterxml/jackson/dataformat/jackson-dataformat-yaml/2.20.1/jackson-dataformat-yaml-2.20.1.jar",
+        "sha256": "030f1d91f7df278e86e1ba3e129fb520871ac16ce53017c735f708823be970db",
+        "dest": "offline-repo/com/fasterxml/jackson/dataformat/jackson-dataformat-yaml/2.20.1",
+        "dest-filename": "jackson-dataformat-yaml-2.20.1.jar"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/com/fasterxml/jackson/dataformat/jackson-dataformat-yaml/2.20.1/jackson-dataformat-yaml-2.20.1.pom",
+        "sha256": "26ba2da0016c2a235b3dc702739c66dceeb18ca054462ae1544dacadf9e0b925",
+        "dest": "offline-repo/com/fasterxml/jackson/dataformat/jackson-dataformat-yaml/2.20.1",
+        "dest-filename": "jackson-dataformat-yaml-2.20.1.pom"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/com/fasterxml/jackson/dataformat/jackson-dataformats-text/2.20.1/jackson-dataformats-text-2.20.1.pom",
+        "sha256": "6c8677caf51cb9ead87db62688f351dccc43acf900a8e34772e410d1338f6aab",
+        "dest": "offline-repo/com/fasterxml/jackson/dataformat/jackson-dataformats-text/2.20.1",
+        "dest-filename": "jackson-dataformats-text-2.20.1.pom"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/com/fasterxml/jackson/datatype/jackson-datatype-jsr310/2.20.1/jackson-datatype-jsr310-2.20.1.jar",
+        "sha256": "692be83c7e2eebb53b995c11d813c603a7d716d60c9d2d4fb9486ecb105f9291",
+        "dest": "offline-repo/com/fasterxml/jackson/datatype/jackson-datatype-jsr310/2.20.1",
+        "dest-filename": "jackson-datatype-jsr310-2.20.1.jar"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/com/fasterxml/jackson/datatype/jackson-datatype-jsr310/2.20.1/jackson-datatype-jsr310-2.20.1.pom",
+        "sha256": "f15fd62eb24476b00ab1ff7720f00b166b6973e6286d14708bb86612ebf923d4",
+        "dest": "offline-repo/com/fasterxml/jackson/datatype/jackson-datatype-jsr310/2.20.1",
+        "dest-filename": "jackson-datatype-jsr310-2.20.1.pom"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/com/fasterxml/jackson/jackson-base/2.20.1/jackson-base-2.20.1.pom",
+        "sha256": "0b748ab0cc7f287db5b6018c614cfe67e7e1f4d80941ce2f41d317ccc3b5b5c5",
+        "dest": "offline-repo/com/fasterxml/jackson/jackson-base/2.20.1",
+        "dest-filename": "jackson-base-2.20.1.pom"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/com/fasterxml/jackson/jackson-bom/2.18.3/jackson-bom-2.18.3.pom",
+        "sha256": "f1d4c6aeb32118650c805fe9bbc5ee940fa8f2cd7d0f04fa4360551e9a27b290",
+        "dest": "offline-repo/com/fasterxml/jackson/jackson-bom/2.18.3",
+        "dest-filename": "jackson-bom-2.18.3.pom"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/com/fasterxml/jackson/jackson-bom/2.20.1/jackson-bom-2.20.1.pom",
+        "sha256": "0c6467ed4c8c7392524ce703ca6ce3ed88596eec390f13b0c264f2f961308a54",
+        "dest": "offline-repo/com/fasterxml/jackson/jackson-bom/2.20.1",
+        "dest-filename": "jackson-bom-2.20.1.pom"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/com/fasterxml/jackson/jackson-parent/2.18.1/jackson-parent-2.18.1.pom",
+        "sha256": "d0822fac1a0226844b8ad445c920c49a4f619169d09b1010a7dfeed19910998c",
+        "dest": "offline-repo/com/fasterxml/jackson/jackson-parent/2.18.1",
+        "dest-filename": "jackson-parent-2.18.1.pom"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/com/fasterxml/jackson/jackson-parent/2.20/jackson-parent-2.20.pom",
+        "sha256": "b43b7f5c62e86b164fae70ae17d6911c5db60799af01057360afda82e4845be5",
+        "dest": "offline-repo/com/fasterxml/jackson/jackson-parent/2.20",
+        "dest-filename": "jackson-parent-2.20.pom"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/com/fasterxml/jackson/module/jackson-modules-java8/2.20.1/jackson-modules-java8-2.20.1.pom",
+        "sha256": "011775f2c5758f0191bacedb4e51438fafdcaf3dab2548bfc4b7d795a454360d",
+        "dest": "offline-repo/com/fasterxml/jackson/module/jackson-modules-java8/2.20.1",
+        "dest-filename": "jackson-modules-java8-2.20.1.pom"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/com/fasterxml/oss-parent/61/oss-parent-61.pom",
+        "sha256": "3649513cf597e9186da0855986a8c543e12bdbd805edeef9c124db56dd036544",
+        "dest": "offline-repo/com/fasterxml/oss-parent/61",
+        "dest-filename": "oss-parent-61.pom"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/com/fasterxml/oss-parent/70/oss-parent-70.pom",
+        "sha256": "26ca8ed6f82c9d2ed7cd32298105bb65c0f9d899db61757a09741586fa93a639",
+        "dest": "offline-repo/com/fasterxml/oss-parent/70",
+        "dest-filename": "oss-parent-70.pom"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/com/formdev/svgSalamander/1.1.4/svgSalamander-1.1.4-sources.jar",
+        "sha256": "dc399ed0adcfc94e57dc8daf5dcf5d6914c427dfa38e9d93fcc6eafeba5e8fdb",
+        "dest": "offline-repo/com/formdev/svgSalamander/1.1.4",
+        "dest-filename": "svgSalamander-1.1.4-sources.jar"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/com/formdev/svgSalamander/1.1.4/svgSalamander-1.1.4.pom",
+        "sha256": "9dd4560623ba4b51139a0dc49daac88cbe5d248cd482b3f3a0b25f619bad52f9",
+        "dest": "offline-repo/com/formdev/svgSalamander/1.1.4",
+        "dest-filename": "svgSalamander-1.1.4.pom"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/com/ginsberg/junit5-system-exit/2.0.2/junit5-system-exit-2.0.2.jar",
+        "sha256": "ca09b81fcd3e531d949e3a266557d8dc31e34b7b6e5ad85db12d0b89d7d10d7d",
+        "dest": "offline-repo/com/ginsberg/junit5-system-exit/2.0.2",
+        "dest-filename": "junit5-system-exit-2.0.2.jar"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/com/ginsberg/junit5-system-exit/2.0.2/junit5-system-exit-2.0.2.pom",
+        "sha256": "8402ff8483b523b5cdd018e07095fb85fdbd3bcb838d2535914874ce82f66ddf",
+        "dest": "offline-repo/com/ginsberg/junit5-system-exit/2.0.2",
+        "dest-filename": "junit5-system-exit-2.0.2.pom"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/com/github/ben-manes/caffeine/caffeine/3.0.5/caffeine-3.0.5.jar",
+        "sha256": "8a9b54d3506a3b92ee46b217bcee79196b21ca6d52dc2967c686a205fb2f9c15",
+        "dest": "offline-repo/com/github/ben-manes/caffeine/caffeine/3.0.5",
+        "dest-filename": "caffeine-3.0.5.jar"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/com/github/ben-manes/caffeine/caffeine/3.0.5/caffeine-3.0.5.pom",
+        "sha256": "bccfdb247ed76b52bbb1430c2282c43bad418ed3c697b4e2a95ad099bbf25cf8",
+        "dest": "offline-repo/com/github/ben-manes/caffeine/caffeine/3.0.5",
+        "dest-filename": "caffeine-3.0.5.pom"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/com/github/jknack/handlebars-helpers/4.3.1/handlebars-helpers-4.3.1.jar",
+        "sha256": "56f0ad4defb444b038a708a8e0d003692df1b912b91219736a764de88ff7867c",
+        "dest": "offline-repo/com/github/jknack/handlebars-helpers/4.3.1",
+        "dest-filename": "handlebars-helpers-4.3.1.jar"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/com/github/jknack/handlebars-helpers/4.3.1/handlebars-helpers-4.3.1.pom",
+        "sha256": "018bfda653dbf6c4191b7b05fe4efed8a3d8d70e3de70a7bed1b188a6de26cd2",
+        "dest": "offline-repo/com/github/jknack/handlebars-helpers/4.3.1",
+        "dest-filename": "handlebars-helpers-4.3.1.pom"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/com/github/jknack/handlebars.java/4.3.1/handlebars.java-4.3.1.pom",
+        "sha256": "5040a40d8153473bde79d9c4d4efb87120a1690fae585b58280707d437420999",
+        "dest": "offline-repo/com/github/jknack/handlebars.java/4.3.1",
+        "dest-filename": "handlebars.java-4.3.1.pom"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/com/github/jknack/handlebars/4.3.1/handlebars-4.3.1.jar",
+        "sha256": "5424fd12e911cf15befd16341b46e0e1bc681aa61e3cb1c070c57e68dccd5bbd",
+        "dest": "offline-repo/com/github/jknack/handlebars/4.3.1",
+        "dest-filename": "handlebars-4.3.1.jar"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/com/github/jknack/handlebars/4.3.1/handlebars-4.3.1.pom",
+        "sha256": "fc3029f24624e98bd60b5a4699210f3f560a394893429cd06ccad844e8f8d415",
+        "dest": "offline-repo/com/github/jknack/handlebars/4.3.1",
+        "dest-filename": "handlebars-4.3.1.pom"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/com/github/kevinstern/software-and-algorithms/1.0/software-and-algorithms-1.0.jar",
+        "sha256": "61ab82439cef37343b14f53154c461619375373a56b9338e895709fb54e0864c",
+        "dest": "offline-repo/com/github/kevinstern/software-and-algorithms/1.0",
+        "dest-filename": "software-and-algorithms-1.0.jar"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/com/github/kevinstern/software-and-algorithms/1.0/software-and-algorithms-1.0.pom",
+        "sha256": "ed971f009354e68c09414c964fbe1a2c85c2c8bbd460122b7497a7b8c5d4f388",
+        "dest": "offline-repo/com/github/kevinstern/software-and-algorithms/1.0",
+        "dest-filename": "software-and-algorithms-1.0.pom"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/com/github/spotbugs/spotbugs-annotations/4.8.4/spotbugs-annotations-4.8.4.jar",
+        "sha256": "baa8208c3a16d4bc08eb3717e295604154f1c12bf9fe547799ed8bae325f2718",
+        "dest": "offline-repo/com/github/spotbugs/spotbugs-annotations/4.8.4",
+        "dest-filename": "spotbugs-annotations-4.8.4.jar"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/com/github/spotbugs/spotbugs-annotations/4.8.4/spotbugs-annotations-4.8.4.pom",
+        "sha256": "a08a2b55726178d971c10f0cd7c3b71f3625c1c0ba992d629f000057c7dabb5e",
+        "dest": "offline-repo/com/github/spotbugs/spotbugs-annotations/4.8.4",
+        "dest-filename": "spotbugs-annotations-4.8.4.pom"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/com/github/spotbugs/spotbugs-annotations/4.9.8/spotbugs-annotations-4.9.8.jar",
+        "sha256": "6f69d6fe9c55a54dcb30e87d8fa2d5f52246af50d7a3445246d9539ef221be1c",
+        "dest": "offline-repo/com/github/spotbugs/spotbugs-annotations/4.9.8",
+        "dest-filename": "spotbugs-annotations-4.9.8.jar"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/com/github/spotbugs/spotbugs-annotations/4.9.8/spotbugs-annotations-4.9.8.pom",
+        "sha256": "ceb72b9264c836b1d1752231792bebcef79e25da27d9d3a6c7445316859ae483",
+        "dest": "offline-repo/com/github/spotbugs/spotbugs-annotations/4.9.8",
+        "dest-filename": "spotbugs-annotations-4.9.8.pom"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/com/github/weisj/jsvg/2.1.0/jsvg-2.1.0.jar",
+        "sha256": "a538142d27c57c55066da02a535cc8eee3afd0d37b3daff8eba6344bd0ffc1b6",
+        "dest": "offline-repo/com/github/weisj/jsvg/2.1.0",
+        "dest-filename": "jsvg-2.1.0.jar"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/com/github/weisj/jsvg/2.1.0/jsvg-2.1.0.pom",
+        "sha256": "363bd8bb1dfc9e28713bfaa88cab3625307668a09e06b106f15f72c0a2cf9fc4",
+        "dest": "offline-repo/com/github/weisj/jsvg/2.1.0",
+        "dest-filename": "jsvg-2.1.0.pom"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/com/google/auto/auto-common/1.2.2/auto-common-1.2.2.jar",
+        "sha256": "f50b1ce8a41fad31a8a819c052f8ffa362ea0a3dbe9ef8f7c7dc9a36d4738a59",
+        "dest": "offline-repo/com/google/auto/auto-common/1.2.2",
+        "dest-filename": "auto-common-1.2.2.jar"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/com/google/auto/auto-common/1.2.2/auto-common-1.2.2.pom",
+        "sha256": "03a992fba4fcfbbcf77a460981181630046e5bae09673a48193c6e0f761271ea",
+        "dest": "offline-repo/com/google/auto/auto-common/1.2.2",
+        "dest-filename": "auto-common-1.2.2.pom"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/com/google/auto/service/auto-service-aggregator/1.0.1/auto-service-aggregator-1.0.1.pom",
+        "sha256": "0481460db59903362b26fabd3bdcd5ec200750f9391bbb6502fe3c7dc2df3e4c",
+        "dest": "offline-repo/com/google/auto/service/auto-service-aggregator/1.0.1",
+        "dest-filename": "auto-service-aggregator-1.0.1.pom"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/com/google/auto/service/auto-service-annotations/1.0.1/auto-service-annotations-1.0.1.jar",
+        "sha256": "c7bec54b7b5588b5967e870341091c5691181d954cf2039f1bf0a6eeb837473b",
+        "dest": "offline-repo/com/google/auto/service/auto-service-annotations/1.0.1",
+        "dest-filename": "auto-service-annotations-1.0.1.jar"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/com/google/auto/service/auto-service-annotations/1.0.1/auto-service-annotations-1.0.1.pom",
+        "sha256": "e9bbf1b3d66ca18004a6a07a20dbfa10ca2ce8367348f741de2fe8fefce68cc2",
+        "dest": "offline-repo/com/google/auto/service/auto-service-annotations/1.0.1",
+        "dest-filename": "auto-service-annotations-1.0.1.pom"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/com/google/auto/value/auto-value-annotations/1.9/auto-value-annotations-1.9.jar",
+        "sha256": "fa5469f4c44ee598a2d8f033ab0a9dcbc6498a0c5e0c998dfa0c2adf51358044",
+        "dest": "offline-repo/com/google/auto/value/auto-value-annotations/1.9",
+        "dest-filename": "auto-value-annotations-1.9.jar"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/com/google/auto/value/auto-value-annotations/1.9/auto-value-annotations-1.9.pom",
+        "sha256": "9220a3dabe75c79334f061b0e40df833448666bac28a8b823bc1e8fd52f8c98a",
+        "dest": "offline-repo/com/google/auto/value/auto-value-annotations/1.9",
+        "dest-filename": "auto-value-annotations-1.9.pom"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/com/google/auto/value/auto-value-parent/1.9/auto-value-parent-1.9.pom",
+        "sha256": "2e3d9dff639601cab881d7e170806bcbd8e031f7ebff259cbb45be57b4cbd787",
+        "dest": "offline-repo/com/google/auto/value/auto-value-parent/1.9",
+        "dest-filename": "auto-value-parent-1.9.pom"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/com/google/code/findbugs/jsr305/3.0.2/jsr305-3.0.2.jar",
+        "sha256": "766ad2a0783f2687962c8ad74ceecc38a28b9f72a2d085ee438b7813e928d0c7",
+        "dest": "offline-repo/com/google/code/findbugs/jsr305/3.0.2",
+        "dest-filename": "jsr305-3.0.2.jar"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/com/google/code/findbugs/jsr305/3.0.2/jsr305-3.0.2.pom",
+        "sha256": "19889dbdf1b254b2601a5ee645b8147a974644882297684c798afe5d63d78dfe",
+        "dest": "offline-repo/com/google/code/findbugs/jsr305/3.0.2",
+        "dest-filename": "jsr305-3.0.2.pom"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/com/google/errorprone/error_prone_annotation/2.47.0/error_prone_annotation-2.47.0.jar",
+        "sha256": "0092c76a8a312651c8b041f57433d759438cbe4b70ebe2044ee59fbe41bc3b1c",
+        "dest": "offline-repo/com/google/errorprone/error_prone_annotation/2.47.0",
+        "dest-filename": "error_prone_annotation-2.47.0.jar"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/com/google/errorprone/error_prone_annotation/2.47.0/error_prone_annotation-2.47.0.pom",
+        "sha256": "d2e67a802d03188bd4a348918fe8dcf83751cc132a23b0e30f7b90c9a766382f",
+        "dest": "offline-repo/com/google/errorprone/error_prone_annotation/2.47.0",
+        "dest-filename": "error_prone_annotation-2.47.0.pom"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/com/google/errorprone/error_prone_annotations/2.41.0/error_prone_annotations-2.41.0.jar",
+        "sha256": "a56e782b5b50811ac204073a355a21d915a2107fce13ec711331ad036f660fcc",
+        "dest": "offline-repo/com/google/errorprone/error_prone_annotations/2.41.0",
+        "dest-filename": "error_prone_annotations-2.41.0.jar"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/com/google/errorprone/error_prone_annotations/2.41.0/error_prone_annotations-2.41.0.pom",
+        "sha256": "a151df1e2e0b48618d8b06a180748a29b3abb39b1b2396f6a1c879a727488c6e",
+        "dest": "offline-repo/com/google/errorprone/error_prone_annotations/2.41.0",
+        "dest-filename": "error_prone_annotations-2.41.0.pom"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/com/google/errorprone/error_prone_annotations/2.47.0/error_prone_annotations-2.47.0.jar",
+        "sha256": "5364bc6f22e72e98195e406a58d3ba1c09ffa11dea0729592cb870dc2de4056d",
+        "dest": "offline-repo/com/google/errorprone/error_prone_annotations/2.47.0",
+        "dest-filename": "error_prone_annotations-2.47.0.jar"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/com/google/errorprone/error_prone_annotations/2.47.0/error_prone_annotations-2.47.0.pom",
+        "sha256": "d80c889a4a6f711f6945fbee79e05ec247b178a567e9d5abf58eb26ebf0a0752",
+        "dest": "offline-repo/com/google/errorprone/error_prone_annotations/2.47.0",
+        "dest-filename": "error_prone_annotations-2.47.0.pom"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/com/google/errorprone/error_prone_check_api/2.47.0/error_prone_check_api-2.47.0.jar",
+        "sha256": "1f6f8cd03a78219d1ca50a5cfa28702dafb087761040d9a71ebc4eaf69d935b0",
+        "dest": "offline-repo/com/google/errorprone/error_prone_check_api/2.47.0",
+        "dest-filename": "error_prone_check_api-2.47.0.jar"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/com/google/errorprone/error_prone_check_api/2.47.0/error_prone_check_api-2.47.0.pom",
+        "sha256": "dd4576dcdf72e0731404b2ba1911f940d1ad467a685ee4483edb752299066ecc",
+        "dest": "offline-repo/com/google/errorprone/error_prone_check_api/2.47.0",
+        "dest-filename": "error_prone_check_api-2.47.0.pom"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/com/google/errorprone/error_prone_core/2.47.0/error_prone_core-2.47.0.jar",
+        "sha256": "612df486f543f572f40e54ad962f3c9c5de6341dd5fcfd8bdd2eadfda79259fa",
+        "dest": "offline-repo/com/google/errorprone/error_prone_core/2.47.0",
+        "dest-filename": "error_prone_core-2.47.0.jar"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/com/google/errorprone/error_prone_core/2.47.0/error_prone_core-2.47.0.pom",
+        "sha256": "5edf86c5a87ba59d8368373204c899ca1ebcd1750eee0139504b567885c76011",
+        "dest": "offline-repo/com/google/errorprone/error_prone_core/2.47.0",
+        "dest-filename": "error_prone_core-2.47.0.pom"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/com/google/errorprone/error_prone_parent/2.41.0/error_prone_parent-2.41.0.pom",
+        "sha256": "c538388d760a5c1c98dcf06f6ed3cfe5f11a651827db5cbd2ed8288c795cad42",
+        "dest": "offline-repo/com/google/errorprone/error_prone_parent/2.41.0",
+        "dest-filename": "error_prone_parent-2.41.0.pom"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/com/google/errorprone/error_prone_parent/2.47.0/error_prone_parent-2.47.0.pom",
+        "sha256": "2368a990c7a63095e1d0d44459d5a4092f0eb31f8562bd12cdf0e1c877b6a685",
+        "dest": "offline-repo/com/google/errorprone/error_prone_parent/2.47.0",
+        "dest-filename": "error_prone_parent-2.47.0.pom"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/com/google/googlejavaformat/google-java-format-parent/1.27.0/google-java-format-parent-1.27.0.pom",
+        "sha256": "aceb8a2534c19d305c058f22ab47df39a0e19b74085b1e4c5b07d3ba45d84250",
+        "dest": "offline-repo/com/google/googlejavaformat/google-java-format-parent/1.27.0",
+        "dest-filename": "google-java-format-parent-1.27.0.pom"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/com/google/googlejavaformat/google-java-format/1.27.0/google-java-format-1.27.0.jar",
+        "sha256": "e0ac64ebc57756b2c724a202aa9b896fd79b61766671ece6f807f84f6630e301",
+        "dest": "offline-repo/com/google/googlejavaformat/google-java-format/1.27.0",
+        "dest-filename": "google-java-format-1.27.0.jar"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/com/google/googlejavaformat/google-java-format/1.27.0/google-java-format-1.27.0.pom",
+        "sha256": "ffb0911800c939bdb4f1c1949cbc0d145767d97419b11fefbcc5b18434b7fcb7",
+        "dest": "offline-repo/com/google/googlejavaformat/google-java-format/1.27.0",
+        "dest-filename": "google-java-format-1.27.0.pom"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/com/google/guava/failureaccess/1.0.3/failureaccess-1.0.3.jar",
+        "sha256": "cbfc3906b19b8f55dd7cfd6dfe0aa4532e834250d7f080bd8d211a3e246b59cb",
+        "dest": "offline-repo/com/google/guava/failureaccess/1.0.3",
+        "dest-filename": "failureaccess-1.0.3.jar"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/com/google/guava/failureaccess/1.0.3/failureaccess-1.0.3.pom",
+        "sha256": "c54beff37f6d42d43e14722d54a522c9ad51ef97fc5b79277e62a3ebf882f3bb",
+        "dest": "offline-repo/com/google/guava/failureaccess/1.0.3",
+        "dest-filename": "failureaccess-1.0.3.pom"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/com/google/guava/guava-parent/26.0-android/guava-parent-26.0-android.pom",
+        "sha256": "f8698ab46ca996ce889c1afc8ca4f25eb8ac6b034dc898d4583742360016cc04",
+        "dest": "offline-repo/com/google/guava/guava-parent/26.0-android",
+        "dest-filename": "guava-parent-26.0-android.pom"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/com/google/guava/guava-parent/33.4.0-android/guava-parent-33.4.0-android.pom",
+        "sha256": "7220ede61026596fbc720ee4b93246fa2d14f328058532b59ef053de397c7d83",
+        "dest": "offline-repo/com/google/guava/guava-parent/33.4.0-android",
+        "dest-filename": "guava-parent-33.4.0-android.pom"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/com/google/guava/guava-parent/33.5.0-jre/guava-parent-33.5.0-jre.pom",
+        "sha256": "68719e687c6e4c9ff3e0fecbef7bd20896f0f4f7b314743ed33c72f962568215",
+        "dest": "offline-repo/com/google/guava/guava-parent/33.5.0-jre",
+        "dest-filename": "guava-parent-33.5.0-jre.pom"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/com/google/guava/guava/33.5.0-jre/guava-33.5.0-jre.jar",
+        "sha256": "1e301f0c52ac248b0b14fdc3d12283c77252d4d6f48521d572e7d8c4c2cc4ac7",
+        "dest": "offline-repo/com/google/guava/guava/33.5.0-jre",
+        "dest-filename": "guava-33.5.0-jre.jar"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/com/google/guava/guava/33.5.0-jre/guava-33.5.0-jre.pom",
+        "sha256": "0478fa78a908b3c31fe6d77be9978aaa621e2a181db84007e3d3b37424a2ac61",
+        "dest": "offline-repo/com/google/guava/guava/33.5.0-jre",
+        "dest-filename": "guava-33.5.0-jre.pom"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/com/google/guava/listenablefuture/9999.0-empty-to-avoid-conflict-with-guava/listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar",
+        "sha256": "b372a037d4230aa57fbeffdef30fd6123f9c0c2db85d0aced00c91b974f33f99",
+        "dest": "offline-repo/com/google/guava/listenablefuture/9999.0-empty-to-avoid-conflict-with-guava",
+        "dest-filename": "listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/com/google/guava/listenablefuture/9999.0-empty-to-avoid-conflict-with-guava/listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.pom",
+        "sha256": "18d4b1db26153d4e55079ce1f76bb1fe05cdb862ef9954a88cbcc4ff38b8679b",
+        "dest": "offline-repo/com/google/guava/listenablefuture/9999.0-empty-to-avoid-conflict-with-guava",
+        "dest-filename": "listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.pom"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/com/google/j2objc/j2objc-annotations/3.1/j2objc-annotations-3.1.jar",
+        "sha256": "84d3a150518485f8140ea99b8a985656749629f6433c92b80c75b36aba3b099b",
+        "dest": "offline-repo/com/google/j2objc/j2objc-annotations/3.1",
+        "dest-filename": "j2objc-annotations-3.1.jar"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/com/google/j2objc/j2objc-annotations/3.1/j2objc-annotations-3.1.pom",
+        "sha256": "14570838500034fc1b47c8205ce1c9d6b255c1ccdd2d1afdcdcbf75e89b24a33",
+        "dest": "offline-repo/com/google/j2objc/j2objc-annotations/3.1",
+        "dest-filename": "j2objc-annotations-3.1.pom"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/com/google/protobuf/protobuf-bom/3.25.5/protobuf-bom-3.25.5.pom",
+        "sha256": "080e2984173238b50e064c226afffbb1b0233520295c790a7fd3d6ae4593f063",
+        "dest": "offline-repo/com/google/protobuf/protobuf-bom/3.25.5",
+        "dest-filename": "protobuf-bom-3.25.5.pom"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/com/google/protobuf/protobuf-java/3.25.5/protobuf-java-3.25.5.jar",
+        "sha256": "8540247fad9e06baefa8fb45eb313802d019f485f14300e0f9d6b556ed88e753",
+        "dest": "offline-repo/com/google/protobuf/protobuf-java/3.25.5",
+        "dest-filename": "protobuf-java-3.25.5.jar"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/com/google/protobuf/protobuf-java/3.25.5/protobuf-java-3.25.5.pom",
+        "sha256": "e752032157a7a39be9be3786684075452a46cd586b2865abd33e707568a4c8af",
+        "dest": "offline-repo/com/google/protobuf/protobuf-java/3.25.5",
+        "dest-filename": "protobuf-java-3.25.5.pom"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/com/google/protobuf/protobuf-parent/3.25.5/protobuf-parent-3.25.5.pom",
+        "sha256": "64cc0e3ad6e85f5aec8f9dcf9341d1379e9525364ff53e23e16d8d5824673ef7",
+        "dest": "offline-repo/com/google/protobuf/protobuf-parent/3.25.5",
+        "dest-filename": "protobuf-parent-3.25.5.pom"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/com/jayway/jsonpath/json-path/2.10.0/json-path-2.10.0.jar",
+        "sha256": "890daa95dd3892d34d9fabc27cd5153656e6f369358625c88f4dc7b79cbd6c5a",
+        "dest": "offline-repo/com/jayway/jsonpath/json-path/2.10.0",
+        "dest-filename": "json-path-2.10.0.jar"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/com/jayway/jsonpath/json-path/2.10.0/json-path-2.10.0.pom",
+        "sha256": "68caa1e4610b9657ca9a3cb8ee6a6f92be3223197dfa1aa4f2a98c2f4f5f04e5",
+        "dest": "offline-repo/com/jayway/jsonpath/json-path/2.10.0",
+        "dest-filename": "json-path-2.10.0.pom"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/com/networknt/json-schema-validator/1.5.9/json-schema-validator-1.5.9.jar",
+        "sha256": "e0b8baeb78fd1ba027454ee3974d8a02f54447eaa510d3052820a7d2160d9ae4",
+        "dest": "offline-repo/com/networknt/json-schema-validator/1.5.9",
+        "dest-filename": "json-schema-validator-1.5.9.jar"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/com/networknt/json-schema-validator/1.5.9/json-schema-validator-1.5.9.pom",
+        "sha256": "13e4d327d45f3398ebf80f477e2470eb6ac263f423d289023bbb2ad5e69c278c",
+        "dest": "offline-repo/com/networknt/json-schema-validator/1.5.9",
+        "dest-filename": "json-schema-validator-1.5.9.pom"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/com/sun/activation/all/1.2.2/all-1.2.2.pom",
+        "sha256": "1973d499cc2c1264aff2d6d052a1c716ae613d018ae1c2f610dd6a4d1c24578e",
+        "dest": "offline-repo/com/sun/activation/all/1.2.2",
+        "dest-filename": "all-1.2.2.pom"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/commons-codec/commons-codec/1.19.0/commons-codec-1.19.0.jar",
+        "sha256": "5c3881e4f556855e9c532927ee0c9dfde94cc66760d5805c031a59887070af5f",
+        "dest": "offline-repo/commons-codec/commons-codec/1.19.0",
+        "dest-filename": "commons-codec-1.19.0.jar"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/commons-codec/commons-codec/1.19.0/commons-codec-1.19.0.pom",
+        "sha256": "e0f3269fa23de0c83130c5659f5f9514cc5422c0bcdf45f2eae004a78b9fca34",
+        "dest": "offline-repo/commons-codec/commons-codec/1.19.0",
+        "dest-filename": "commons-codec-1.19.0.pom"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/commons-fileupload/commons-fileupload/1.6.0/commons-fileupload-1.6.0.jar",
+        "sha256": "9383272c93569afeabedb16923a94a6dc8a5bd7a2f9f83bf326af4ee68434629",
+        "dest": "offline-repo/commons-fileupload/commons-fileupload/1.6.0",
+        "dest-filename": "commons-fileupload-1.6.0.jar"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/commons-fileupload/commons-fileupload/1.6.0/commons-fileupload-1.6.0.pom",
+        "sha256": "e56093d06af5ac2382daae460b612da7926f4a3d06b1eae08c4cb32df43cfe74",
+        "dest": "offline-repo/commons-fileupload/commons-fileupload/1.6.0",
+        "dest-filename": "commons-fileupload-1.6.0.pom"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/commons-io/commons-io/2.20.0/commons-io-2.20.0.jar",
+        "sha256": "df90bba0fe3cb586b7f164e78fe8f8f4da3f2dd5c27fa645f888100ccc25dd72",
+        "dest": "offline-repo/commons-io/commons-io/2.20.0",
+        "dest-filename": "commons-io-2.20.0.jar"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/commons-io/commons-io/2.20.0/commons-io-2.20.0.pom",
+        "sha256": "bdbdf81072c190ee9a8b181a5c58f5bd917a750fb13a256debbf53f5dbd33a2a",
+        "dest": "offline-repo/commons-io/commons-io/2.20.0",
+        "dest-filename": "commons-io-2.20.0.pom"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/io/github/classgraph/classgraph/4.8.184/classgraph-4.8.184.jar",
+        "sha256": "6e564e29cec95a392268a609f09071d56199383d906ac70e91753a7998d1a3e8",
+        "dest": "offline-repo/io/github/classgraph/classgraph/4.8.184",
+        "dest-filename": "classgraph-4.8.184.jar"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/io/github/classgraph/classgraph/4.8.184/classgraph-4.8.184.pom",
+        "sha256": "37b235349a80c75ae8912fa008edee9e8b8834be769a8aed08ba74c5b0af81e0",
+        "dest": "offline-repo/io/github/classgraph/classgraph/4.8.184",
+        "dest-filename": "classgraph-4.8.184.pom"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/io/github/eisop/dataflow-errorprone/3.41.0-eisop1/dataflow-errorprone-3.41.0-eisop1.jar",
+        "sha256": "10434fba4e53f55fa9c76904cde414b918932548c9dfc4e2d634ac05ff7a7d10",
+        "dest": "offline-repo/io/github/eisop/dataflow-errorprone/3.41.0-eisop1",
+        "dest-filename": "dataflow-errorprone-3.41.0-eisop1.jar"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/io/github/eisop/dataflow-errorprone/3.41.0-eisop1/dataflow-errorprone-3.41.0-eisop1.pom",
+        "sha256": "23f1cdfa4613c00cc6ea5c9f5360e1471b449f82633f13cf5ff6cdb34fa31ebd",
+        "dest": "offline-repo/io/github/eisop/dataflow-errorprone/3.41.0-eisop1",
+        "dest-filename": "dataflow-errorprone-3.41.0-eisop1.pom"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/io/github/java-diff-utils/java-diff-utils-parent/4.12/java-diff-utils-parent-4.12.pom",
+        "sha256": "d811cf9f118cc2cad130c9427ad55c174d4c0a6f1a00ac1ae1c9bcbec5c44b19",
+        "dest": "offline-repo/io/github/java-diff-utils/java-diff-utils-parent/4.12",
+        "dest-filename": "java-diff-utils-parent-4.12.pom"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/io/github/java-diff-utils/java-diff-utils/4.12/java-diff-utils-4.12.jar",
+        "sha256": "9990a2039778f6b4cc94790141c2868864eacee0620c6c459451121a901cd5b5",
+        "dest": "offline-repo/io/github/java-diff-utils/java-diff-utils/4.12",
+        "dest-filename": "java-diff-utils-4.12.jar"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/io/github/java-diff-utils/java-diff-utils/4.12/java-diff-utils-4.12.pom",
+        "sha256": "c26e097edc8ec6805d1319817d23d4e496cc1015cc55dc5202112d8f6a9165fc",
+        "dest": "offline-repo/io/github/java-diff-utils/java-diff-utils/4.12",
+        "dest-filename": "java-diff-utils-4.12.pom"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/jakarta/activation/jakarta.activation-api/1.2.2/jakarta.activation-api-1.2.2.jar",
+        "sha256": "a187a939103aef5849a7af84bd7e27be2d120c410af291437375ffe061f4f09d",
+        "dest": "offline-repo/jakarta/activation/jakarta.activation-api/1.2.2",
+        "dest-filename": "jakarta.activation-api-1.2.2.jar"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/jakarta/activation/jakarta.activation-api/1.2.2/jakarta.activation-api-1.2.2.pom",
+        "sha256": "5e50fe938068471f504a7efc4071823425b520eabc6f80c72d935ebd54683091",
+        "dest": "offline-repo/jakarta/activation/jakarta.activation-api/1.2.2",
+        "dest-filename": "jakarta.activation-api-1.2.2.pom"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/jakarta/annotation/jakarta.annotation-api/2.1.1/jakarta.annotation-api-2.1.1-sources.jar",
+        "sha256": "4b8abc5d33e33ad0cc53588532dafece90135cc83629429534af1c0900747094",
+        "dest": "offline-repo/jakarta/annotation/jakarta.annotation-api/2.1.1",
+        "dest-filename": "jakarta.annotation-api-2.1.1-sources.jar"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/jakarta/annotation/jakarta.annotation-api/2.1.1/jakarta.annotation-api-2.1.1.pom",
+        "sha256": "af650eca1de1b98741006acd82507e4408cffedd2fee33a0ea463d61508db7ec",
+        "dest": "offline-repo/jakarta/annotation/jakarta.annotation-api/2.1.1",
+        "dest-filename": "jakarta.annotation-api-2.1.1.pom"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/jakarta/annotation/jakarta.annotation-api/3.0.0/jakarta.annotation-api-3.0.0.jar",
+        "sha256": "b01f55552284cfb149411e64eabca75e942d26d2e1786b32914250e4330afaa2",
+        "dest": "offline-repo/jakarta/annotation/jakarta.annotation-api/3.0.0",
+        "dest-filename": "jakarta.annotation-api-3.0.0.jar"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/jakarta/annotation/jakarta.annotation-api/3.0.0/jakarta.annotation-api-3.0.0.pom",
+        "sha256": "9fc66a87375df8443aba6bdcc1d4ff07f126542583785a482a9262a19bfe8eae",
+        "dest": "offline-repo/jakarta/annotation/jakarta.annotation-api/3.0.0",
+        "dest-filename": "jakarta.annotation-api-3.0.0.pom"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/jakarta/json/jakarta.json-api/2.1.3/jakarta.json-api-2.1.3-sources.jar",
+        "sha256": "1b1f8585037ae1f34afd052013cc36788853bd4ad4ed566fe5f190b63c5008d2",
+        "dest": "offline-repo/jakarta/json/jakarta.json-api/2.1.3",
+        "dest-filename": "jakarta.json-api-2.1.3-sources.jar"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/jakarta/json/jakarta.json-api/2.1.3/jakarta.json-api-2.1.3.jar",
+        "sha256": "bc934142805ea1d794f1440563965a3861a2a9fb7414ecd3fe44f26500734414",
+        "dest": "offline-repo/jakarta/json/jakarta.json-api/2.1.3",
+        "dest-filename": "jakarta.json-api-2.1.3.jar"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/jakarta/json/jakarta.json-api/2.1.3/jakarta.json-api-2.1.3.pom",
+        "sha256": "416a73971385a0be43f9da8a477aa64f4814ac52187d88f3e24f215b7f89dfde",
+        "dest": "offline-repo/jakarta/json/jakarta.json-api/2.1.3",
+        "dest-filename": "jakarta.json-api-2.1.3.pom"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/jakarta/xml/bind/jakarta.xml.bind-api-parent/2.3.3/jakarta.xml.bind-api-parent-2.3.3.pom",
+        "sha256": "280da531760166d4412368d0dd899ef4aebfd0a7d82bf233502e29856806ada9",
+        "dest": "offline-repo/jakarta/xml/bind/jakarta.xml.bind-api-parent/2.3.3",
+        "dest-filename": "jakarta.xml.bind-api-parent-2.3.3.pom"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/jakarta/xml/bind/jakarta.xml.bind-api/2.3.3/jakarta.xml.bind-api-2.3.3.jar",
+        "sha256": "c04539f472e9a6dd0c7685ea82d677282269ab8e7baca2e14500e381e0c6cec5",
+        "dest": "offline-repo/jakarta/xml/bind/jakarta.xml.bind-api/2.3.3",
+        "dest-filename": "jakarta.xml.bind-api-2.3.3.jar"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/jakarta/xml/bind/jakarta.xml.bind-api/2.3.3/jakarta.xml.bind-api-2.3.3.pom",
+        "sha256": "7fe2ca5dce4b14a646bbf921d13ca42caf2a2c0654da155c7563865c989396fd",
+        "dest": "offline-repo/jakarta/xml/bind/jakarta.xml.bind-api/2.3.3",
+        "dest-filename": "jakarta.xml.bind-api-2.3.3.pom"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/javax/inject/javax.inject/1/javax.inject-1.jar",
+        "sha256": "91c77044a50c481636c32d916fd89c9118a72195390452c81065080f957de7ff",
+        "dest": "offline-repo/javax/inject/javax.inject/1",
+        "dest-filename": "javax.inject-1.jar"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/javax/inject/javax.inject/1/javax.inject-1.pom",
+        "sha256": "943e12b100627804638fa285805a0ab788a680266531e650921ebfe4621a8bfa",
+        "dest": "offline-repo/javax/inject/javax.inject/1",
+        "dest-filename": "javax.inject-1.pom"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/junit/junit/3.8.1/junit-3.8.1.jar",
+        "sha256": "b58e459509e190bed737f3592bc1950485322846cf10e78ded1d065153012d70",
+        "dest": "offline-repo/junit/junit/3.8.1",
+        "dest-filename": "junit-3.8.1.jar"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/junit/junit/3.8.1/junit-3.8.1.pom",
+        "sha256": "cd98c63c09205d107b08ed777514cb0be9ddefb89afee79f4f79a925bb149dab",
+        "dest": "offline-repo/junit/junit/3.8.1",
+        "dest-filename": "junit-3.8.1.pom"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/junit/junit/4.13.2/junit-4.13.2.jar",
+        "sha256": "8e495b634469d64fb8acfa3495a065cbacc8a0fff55ce1e31007be4c16dc57d3",
+        "dest": "offline-repo/junit/junit/4.13.2",
+        "dest-filename": "junit-4.13.2.jar"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/junit/junit/4.13.2/junit-4.13.2.pom",
+        "sha256": "569b6977ee4603c965c1c46c3058fa6e969291b0160eb6964dd092cd89eadd94",
+        "dest": "offline-repo/junit/junit/4.13.2",
+        "dest-filename": "junit-4.13.2.pom"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/net/bytebuddy/byte-buddy-parent/1.18.4/byte-buddy-parent-1.18.4.pom",
+        "sha256": "e88078a2b1504957124d35e42f66d56ac37c269c0c1c909523f36cc3e2f45a06",
+        "dest": "offline-repo/net/bytebuddy/byte-buddy-parent/1.18.4",
+        "dest-filename": "byte-buddy-parent-1.18.4.pom"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/net/bytebuddy/byte-buddy/1.18.4/byte-buddy-1.18.4.jar",
+        "sha256": "9c828fa0adc9d607eaaa79259c2eae28eeb013bee656651b323ae15d448bde18",
+        "dest": "offline-repo/net/bytebuddy/byte-buddy/1.18.4",
+        "dest-filename": "byte-buddy-1.18.4.jar"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/net/bytebuddy/byte-buddy/1.18.4/byte-buddy-1.18.4.pom",
+        "sha256": "6d65974f81f3b11897dd045d2fd7384690677a832db3c29d339eeed7ec7b5e4f",
+        "dest": "offline-repo/net/bytebuddy/byte-buddy/1.18.4",
+        "dest-filename": "byte-buddy-1.18.4.pom"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/net/java/dev/javacc/javacc/7.0.13/javacc-7.0.13.jar",
+        "sha256": "a4ea46021ec567d89ca305763eedf738ba8a63601445e1aad08a329a6554502a",
+        "dest": "offline-repo/net/java/dev/javacc/javacc/7.0.13",
+        "dest-filename": "javacc-7.0.13.jar"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/net/java/dev/javacc/javacc/7.0.13/javacc-7.0.13.pom",
+        "sha256": "48163e48e0dcafc82a100b3723832bc5a2f7904f6b8236a59675ae0146ca92c4",
+        "dest": "offline-repo/net/java/dev/javacc/javacc/7.0.13",
+        "dest-filename": "javacc-7.0.13.pom"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/net/javacrumbs/json-unit/json-unit-core/2.40.1/json-unit-core-2.40.1.jar",
+        "sha256": "adb7e82bff755c8a90c3b7412226f3a72ed4a8bbdb0cdb3726b46905036051dc",
+        "dest": "offline-repo/net/javacrumbs/json-unit/json-unit-core/2.40.1",
+        "dest-filename": "json-unit-core-2.40.1.jar"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/net/javacrumbs/json-unit/json-unit-core/2.40.1/json-unit-core-2.40.1.pom",
+        "sha256": "7d04558dafbdeed6270b1683061da4fa78fbeaa86502043d21e46575a8287e11",
+        "dest": "offline-repo/net/javacrumbs/json-unit/json-unit-core/2.40.1",
+        "dest-filename": "json-unit-core-2.40.1.pom"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/net/javacrumbs/json-unit/json-unit-parent/2.40.1/json-unit-parent-2.40.1.pom",
+        "sha256": "1a008d0a7ca4103c26fe51a4de8b6df3a5b92864191cd18b19f101ba6177c994",
+        "dest": "offline-repo/net/javacrumbs/json-unit/json-unit-parent/2.40.1",
+        "dest-filename": "json-unit-parent-2.40.1.pom"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/net/minidev/accessors-smart/2.6.0/accessors-smart-2.6.0.jar",
+        "sha256": "222c9f547bb20a99fc486403a398352d1306fb671b38abd7ecab6401df170e61",
+        "dest": "offline-repo/net/minidev/accessors-smart/2.6.0",
+        "dest-filename": "accessors-smart-2.6.0.jar"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/net/minidev/accessors-smart/2.6.0/accessors-smart-2.6.0.pom",
+        "sha256": "268315791ec661e28614f461212c06181c06a042733428d8ba711f0aad56e9f9",
+        "dest": "offline-repo/net/minidev/accessors-smart/2.6.0",
+        "dest-filename": "accessors-smart-2.6.0.pom"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/net/minidev/json-smart/2.6.0/json-smart-2.6.0.jar",
+        "sha256": "1ae4b561458afb540be8ec5c6dbb4f2e715a319a7ae64854998aaf924770d61b",
+        "dest": "offline-repo/net/minidev/json-smart/2.6.0",
+        "dest-filename": "json-smart-2.6.0.jar"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/net/minidev/json-smart/2.6.0/json-smart-2.6.0.pom",
+        "sha256": "83f193cfaef334ee79a249453042ed5f084db8cd9c916a2387b436e9a8fb73a7",
+        "dest": "offline-repo/net/minidev/json-smart/2.6.0",
+        "dest-filename": "json-smart-2.6.0.pom"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/net/sf/jopt-simple/jopt-simple/5.0.4/jopt-simple-5.0.4.jar",
+        "sha256": "df26cc58f235f477db07f753ba5a3ab243ebe5789d9f89ecf68dd62ea9a66c28",
+        "dest": "offline-repo/net/sf/jopt-simple/jopt-simple/5.0.4",
+        "dest-filename": "jopt-simple-5.0.4.jar"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/net/sf/jopt-simple/jopt-simple/5.0.4/jopt-simple-5.0.4.pom",
+        "sha256": "6a67763b76afcd9c80b95e5c5e24782d18cc1b0e3d9b454ad3f8754c76b76815",
+        "dest": "offline-repo/net/sf/jopt-simple/jopt-simple/5.0.4",
+        "dest-filename": "jopt-simple-5.0.4.pom"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/net/trajano/commons/commons-testing/2.1.0/commons-testing-2.1.0.jar",
+        "sha256": "a179b984ddc68a38ab4f5bf2ac32af6035920b855d4dc151fe93dfcaada75199",
+        "dest": "offline-repo/net/trajano/commons/commons-testing/2.1.0",
+        "dest-filename": "commons-testing-2.1.0.jar"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/net/trajano/commons/commons-testing/2.1.0/commons-testing-2.1.0.pom",
+        "sha256": "63972213fd74b95b4c75dd6c6361a00ef35fbc7107b3c011604fb9152ffcb05a",
+        "dest": "offline-repo/net/trajano/commons/commons-testing/2.1.0",
+        "dest-filename": "commons-testing-2.1.0.pom"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/net/trajano/trajano/12/trajano-12.pom",
+        "sha256": "afb36df34d66787664afacd86723c131f06d9cbee338d982983472873a25d2e8",
+        "dest": "offline-repo/net/trajano/trajano/12",
+        "dest-filename": "trajano-12.pom"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/nl/jqno/equalsverifier/equalsverifier/4.3.1/equalsverifier-4.3.1.jar",
+        "sha256": "5aebfc79cde5c92d37367017450b1dd2a4ddf72a4d9025e63cdec4e34b65c913",
+        "dest": "offline-repo/nl/jqno/equalsverifier/equalsverifier/4.3.1",
+        "dest-filename": "equalsverifier-4.3.1.jar"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/nl/jqno/equalsverifier/equalsverifier/4.3.1/equalsverifier-4.3.1.pom",
+        "sha256": "ed4ac57f8accdaabeef3b7988cd9d58a25424992cadd9c1d41bbf6cd931329af",
+        "dest": "offline-repo/nl/jqno/equalsverifier/equalsverifier/4.3.1",
+        "dest-filename": "equalsverifier-4.3.1.pom"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/org/apache/apache/27/apache-27.pom",
+        "sha256": "b2b0fc69e22a650c3892f1c366d77076f29575c6738df4c7a70a44844484cdf9",
+        "dest": "offline-repo/org/apache/apache/27",
+        "dest-filename": "apache-27.pom"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/org/apache/apache/29/apache-29.pom",
+        "sha256": "3e49037174820bbd0df63420a977255886398954c2a06291fa61f727ac35b377",
+        "dest": "offline-repo/org/apache/apache/29",
+        "dest-filename": "apache-29.pom"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/org/apache/apache/34/apache-34.pom",
+        "sha256": "3671ae9d4d062ae3bb985731c76088bb2f6f7d7254e2d304ee9f690b97651328",
+        "dest": "offline-repo/org/apache/apache/34",
+        "dest-filename": "apache-34.pom"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/org/apache/apache/35/apache-35.pom",
+        "sha256": "ea297dcd114136e8b8e8b630230d52a76c2fc69f6c5db25d672b1857000728b8",
+        "dest": "offline-repo/org/apache/apache/35",
+        "dest-filename": "apache-35.pom"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/org/apache/commons/commons-compress/1.28.0/commons-compress-1.28.0-sources.jar",
+        "sha256": "6de9de4559f12bba6d41789c72f6a2a424514f2d2a3f7f49e2a3c52414db9632",
+        "dest": "offline-repo/org/apache/commons/commons-compress/1.28.0",
+        "dest-filename": "commons-compress-1.28.0-sources.jar"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/org/apache/commons/commons-compress/1.28.0/commons-compress-1.28.0.jar",
+        "sha256": "e1522945218456f3649a39bc4afd70ce4bd466221519dba7d378f2141a4642ca",
+        "dest": "offline-repo/org/apache/commons/commons-compress/1.28.0",
+        "dest-filename": "commons-compress-1.28.0.jar"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/org/apache/commons/commons-compress/1.28.0/commons-compress-1.28.0.pom",
+        "sha256": "033f4c78d632da88d0eb8ead974fc14a264392cebf12ab6c68d6cea7adf0c64a",
+        "dest": "offline-repo/org/apache/commons/commons-compress/1.28.0",
+        "dest-filename": "commons-compress-1.28.0.pom"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/org/apache/commons/commons-jcs3-core/3.2.1/commons-jcs3-core-3.2.1-sources.jar",
+        "sha256": "fb252a6690f41d547bcbf32178301d98fb30a61ee397ac7facc30130aaa519af",
+        "dest": "offline-repo/org/apache/commons/commons-jcs3-core/3.2.1",
+        "dest-filename": "commons-jcs3-core-3.2.1-sources.jar"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/org/apache/commons/commons-jcs3-core/3.2.1/commons-jcs3-core-3.2.1.jar",
+        "sha256": "12c6fe08223820089f60969b6088e6ac5d358aa872de78357585cdacb6c61049",
+        "dest": "offline-repo/org/apache/commons/commons-jcs3-core/3.2.1",
+        "dest-filename": "commons-jcs3-core-3.2.1.jar"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/org/apache/commons/commons-jcs3-core/3.2.1/commons-jcs3-core-3.2.1.pom",
+        "sha256": "98f457cf68dd18065841e9f25a533e6d081836b72266db216a607eab80bbf102",
+        "dest": "offline-repo/org/apache/commons/commons-jcs3-core/3.2.1",
+        "dest-filename": "commons-jcs3-core-3.2.1.pom"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/org/apache/commons/commons-jcs3/3.2.1/commons-jcs3-3.2.1.pom",
+        "sha256": "0d6869f4c3e94d41b121defae937d440a05a65c7e47c30d724467decf21a9cdf",
+        "dest": "offline-repo/org/apache/commons/commons-jcs3/3.2.1",
+        "dest-filename": "commons-jcs3-3.2.1.pom"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/org/apache/commons/commons-lang3/3.18.0/commons-lang3-3.18.0.jar",
+        "sha256": "4eeeae8d20c078abb64b015ec158add383ac581571cddc45c68f0c9ae0230720",
+        "dest": "offline-repo/org/apache/commons/commons-lang3/3.18.0",
+        "dest-filename": "commons-lang3-3.18.0.jar"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/org/apache/commons/commons-lang3/3.18.0/commons-lang3-3.18.0.pom",
+        "sha256": "aa254b373b6f6d46bc9dca86331b072a8ab86eb25ea9921fd439618392e98a16",
+        "dest": "offline-repo/org/apache/commons/commons-lang3/3.18.0",
+        "dest-filename": "commons-lang3-3.18.0.pom"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/org/apache/commons/commons-lang3/3.20.0/commons-lang3-3.20.0.jar",
+        "sha256": "69e5c9fa35da7a51a5fd2099dfe56a2d8d32cf233e2f6d770e796146440263f4",
+        "dest": "offline-repo/org/apache/commons/commons-lang3/3.20.0",
+        "dest-filename": "commons-lang3-3.20.0.jar"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/org/apache/commons/commons-lang3/3.20.0/commons-lang3-3.20.0.pom",
+        "sha256": "7ca83b2709c1e7a9e03b576cd41422190379489a80866e542f8c8b955411a2aa",
+        "dest": "offline-repo/org/apache/commons/commons-lang3/3.20.0",
+        "dest-filename": "commons-lang3-3.20.0.pom"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/org/apache/commons/commons-parent/58/commons-parent-58.pom",
+        "sha256": "2d4b12e18899063abd7c75278b5fa97a3729d80878ceecb6a40d946e9c0d5590",
+        "dest": "offline-repo/org/apache/commons/commons-parent/58",
+        "dest-filename": "commons-parent-58.pom"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/org/apache/commons/commons-parent/84/commons-parent-84.pom",
+        "sha256": "9239fb97101db27070e4983d10d33a0e91cf676cad91bf53815422c3561ef9b1",
+        "dest": "offline-repo/org/apache/commons/commons-parent/84",
+        "dest-filename": "commons-parent-84.pom"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/org/apache/commons/commons-parent/85/commons-parent-85.pom",
+        "sha256": "d189ff2c0027e96bb65d31e6f227ed2af966169b36af1e973dd5ba08926dc7b5",
+        "dest": "offline-repo/org/apache/commons/commons-parent/85",
+        "dest-filename": "commons-parent-85.pom"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/org/apache/commons/commons-parent/92/commons-parent-92.pom",
+        "sha256": "94f6c027b15f6402995dd1b2c7ea35bfe1ebc88b6832b3134368b41998721953",
+        "dest": "offline-repo/org/apache/commons/commons-parent/92",
+        "dest-filename": "commons-parent-92.pom"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/org/apache/httpcomponents/client5/httpclient5-parent/5.5.1/httpclient5-parent-5.5.1.pom",
+        "sha256": "e0ee1021c208328abf75c3ddd1f2f1d31476e0f9bfcc889fa1ea79bffb7316d5",
+        "dest": "offline-repo/org/apache/httpcomponents/client5/httpclient5-parent/5.5.1",
+        "dest-filename": "httpclient5-parent-5.5.1.pom"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/org/apache/httpcomponents/client5/httpclient5/5.5.1/httpclient5-5.5.1.jar",
+        "sha256": "2e1e5d0ccf60d078bac6e3b029076afa8433a6a6d93eefdb46bce50720b58b7d",
+        "dest": "offline-repo/org/apache/httpcomponents/client5/httpclient5/5.5.1",
+        "dest-filename": "httpclient5-5.5.1.jar"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/org/apache/httpcomponents/client5/httpclient5/5.5.1/httpclient5-5.5.1.pom",
+        "sha256": "f381d1bde581bb36992f14674a9ac88f7362b3e35c48a99805bc56e1df931647",
+        "dest": "offline-repo/org/apache/httpcomponents/client5/httpclient5/5.5.1",
+        "dest-filename": "httpclient5-5.5.1.pom"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/org/apache/httpcomponents/core5/httpcore5-h2/5.3.6/httpcore5-h2-5.3.6.jar",
+        "sha256": "479a8aa5e6f99030a2a446a68d1f62320698932746f811fc656a1ea06b94184d",
+        "dest": "offline-repo/org/apache/httpcomponents/core5/httpcore5-h2/5.3.6",
+        "dest-filename": "httpcore5-h2-5.3.6.jar"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/org/apache/httpcomponents/core5/httpcore5-h2/5.3.6/httpcore5-h2-5.3.6.pom",
+        "sha256": "95812c2bfbcf3ec1d67228a5407179a89852a14afd8d32184059ea9d25424d5b",
+        "dest": "offline-repo/org/apache/httpcomponents/core5/httpcore5-h2/5.3.6",
+        "dest-filename": "httpcore5-h2-5.3.6.pom"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/org/apache/httpcomponents/core5/httpcore5-parent/5.3.6/httpcore5-parent-5.3.6.pom",
+        "sha256": "de45574522b38fd0359095cd41d78a438217a10af90c20fd2c2a4780c47a730b",
+        "dest": "offline-repo/org/apache/httpcomponents/core5/httpcore5-parent/5.3.6",
+        "dest-filename": "httpcore5-parent-5.3.6.pom"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/org/apache/httpcomponents/core5/httpcore5/5.3.6/httpcore5-5.3.6.jar",
+        "sha256": "8fb4528d3e970aca440523a1bd698a389fa710ecfea4c5c6096698b86d1669ce",
+        "dest": "offline-repo/org/apache/httpcomponents/core5/httpcore5/5.3.6",
+        "dest-filename": "httpcore5-5.3.6.jar"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/org/apache/httpcomponents/core5/httpcore5/5.3.6/httpcore5-5.3.6.pom",
+        "sha256": "8e37043c6fc40289fe3f0cafd33d0d7e1a10ace4f74495bbc5be39586614718f",
+        "dest": "offline-repo/org/apache/httpcomponents/core5/httpcore5/5.3.6",
+        "dest-filename": "httpcore5-5.3.6.pom"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/org/apache/httpcomponents/httpcomponents-parent/13/httpcomponents-parent-13.pom",
+        "sha256": "e4287867035856c737420368dd586e5e57e702098135840cf3d73e9c8363d7b3",
+        "dest": "offline-repo/org/apache/httpcomponents/httpcomponents-parent/13",
+        "dest-filename": "httpcomponents-parent-13.pom"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/org/apache/httpcomponents/httpcomponents-parent/14/httpcomponents-parent-14.pom",
+        "sha256": "5dceb6ab206a419179273f15d0d2b472f9472bbb747c6c8b7e96daaf78cc4527",
+        "dest": "offline-repo/org/apache/httpcomponents/httpcomponents-parent/14",
+        "dest-filename": "httpcomponents-parent-14.pom"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/org/apiguardian/apiguardian-api/1.1.2/apiguardian-api-1.1.2.jar",
+        "sha256": "b509448ac506d607319f182537f0b35d71007582ec741832a1f111e5b5b70b38",
+        "dest": "offline-repo/org/apiguardian/apiguardian-api/1.1.2",
+        "dest-filename": "apiguardian-api-1.1.2.jar"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/org/apiguardian/apiguardian-api/1.1.2/apiguardian-api-1.1.2.pom",
+        "sha256": "32355081d109095c3d5d374d5a43b4f4c1b75d549e983ef50723e2772e5302a0",
+        "dest": "offline-repo/org/apiguardian/apiguardian-api/1.1.2",
+        "dest-filename": "apiguardian-api-1.1.2.pom"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/org/awaitility/awaitility-parent/4.3.0/awaitility-parent-4.3.0.pom",
+        "sha256": "7af9ce8a09581211557e6cc8e2909bd80666b34e922a28587c773096c1022093",
+        "dest": "offline-repo/org/awaitility/awaitility-parent/4.3.0",
+        "dest-filename": "awaitility-parent-4.3.0.pom"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/org/awaitility/awaitility/4.3.0/awaitility-4.3.0.jar",
+        "sha256": "ee58568ea5945dcf988551501655183dc184e23e45a8e013fdfd9036194e6f7b",
+        "dest": "offline-repo/org/awaitility/awaitility/4.3.0",
+        "dest-filename": "awaitility-4.3.0.jar"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/org/awaitility/awaitility/4.3.0/awaitility-4.3.0.pom",
+        "sha256": "ec817516c83141a33f695ff8f4d73ca6df3af268c3ab377e5cee7effccca8140",
+        "dest": "offline-repo/org/awaitility/awaitility/4.3.0",
+        "dest-filename": "awaitility-4.3.0.pom"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/org/checkerframework/checker-qual/3.19.0/checker-qual-3.19.0.jar",
+        "sha256": "a827c49183f3a632277d27a0a4673686cb341507447b9d570261094bd748aa68",
+        "dest": "offline-repo/org/checkerframework/checker-qual/3.19.0",
+        "dest-filename": "checker-qual-3.19.0.jar"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/org/checkerframework/checker-qual/3.19.0/checker-qual-3.19.0.pom",
+        "sha256": "29ba9c5ce1a94b700bd823c4ed612f5827b590f19a49775fd7eb8f997f8aa371",
+        "dest": "offline-repo/org/checkerframework/checker-qual/3.19.0",
+        "dest-filename": "checker-qual-3.19.0.pom"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/org/eclipse/ee4j/project/1.0.6/project-1.0.6.pom",
+        "sha256": "4e7d8329d8da7dcf30779d824241be145f27108932f5a5a24eb907677bc8d72d",
+        "dest": "offline-repo/org/eclipse/ee4j/project/1.0.6",
+        "dest-filename": "project-1.0.6.pom"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/org/eclipse/ee4j/project/1.0.7/project-1.0.7.pom",
+        "sha256": "205c039a42cbae3556efbeb04a483eb3a3cf9550bd75bf84260dc8f28218f105",
+        "dest": "offline-repo/org/eclipse/ee4j/project/1.0.7",
+        "dest-filename": "project-1.0.7.pom"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/org/eclipse/ee4j/project/1.0.8/project-1.0.8.pom",
+        "sha256": "0d0c7b6e54a35eaf6c246e107eb1a8c7ac8ff0a0b84c489b07a357713adf674b",
+        "dest": "offline-repo/org/eclipse/ee4j/project/1.0.8",
+        "dest-filename": "project-1.0.8.pom"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/org/eclipse/ee4j/project/1.0.9/project-1.0.9.pom",
+        "sha256": "825379934a1cf29249f349f2d18adaf79a7b2cb2dbe231518974e1ee70941c17",
+        "dest": "offline-repo/org/eclipse/ee4j/project/1.0.9",
+        "dest-filename": "project-1.0.9.pom"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/org/eclipse/jetty/http2/http2-common/11.0.26/http2-common-11.0.26.jar",
+        "sha256": "4878427ca7129c66c6c870296a4224a9d695fc194d1a6851015d7936fea3e4ec",
+        "dest": "offline-repo/org/eclipse/jetty/http2/http2-common/11.0.26",
+        "dest-filename": "http2-common-11.0.26.jar"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/org/eclipse/jetty/http2/http2-common/11.0.26/http2-common-11.0.26.pom",
+        "sha256": "4bbf43ad051b6d934d7eb0b1b02d7deaf6a25aab7052a064159fefd9f5206e34",
+        "dest": "offline-repo/org/eclipse/jetty/http2/http2-common/11.0.26",
+        "dest-filename": "http2-common-11.0.26.pom"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/org/eclipse/jetty/http2/http2-hpack/11.0.26/http2-hpack-11.0.26.jar",
+        "sha256": "269d050fd75e37b52ed6ba83278acb4a0a6ff76bc0b83f097a90a265dfef7ceb",
+        "dest": "offline-repo/org/eclipse/jetty/http2/http2-hpack/11.0.26",
+        "dest-filename": "http2-hpack-11.0.26.jar"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/org/eclipse/jetty/http2/http2-hpack/11.0.26/http2-hpack-11.0.26.pom",
+        "sha256": "1e6b958a9b9b0c69f833370feb26734733a2d7ba485ef70de262bce08c9309e8",
+        "dest": "offline-repo/org/eclipse/jetty/http2/http2-hpack/11.0.26",
+        "dest-filename": "http2-hpack-11.0.26.pom"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/org/eclipse/jetty/http2/http2-parent/11.0.26/http2-parent-11.0.26.pom",
+        "sha256": "22d867702d4fb8f0478f1ac7b1cf32aaa571488577199fc9b6696497035b0a4d",
+        "dest": "offline-repo/org/eclipse/jetty/http2/http2-parent/11.0.26",
+        "dest-filename": "http2-parent-11.0.26.pom"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/org/eclipse/jetty/http2/http2-server/11.0.26/http2-server-11.0.26.jar",
+        "sha256": "bcb952f1ed61ddc594b6a6cdb0e0c1e587c89611e81af086860b49c44ff415cc",
+        "dest": "offline-repo/org/eclipse/jetty/http2/http2-server/11.0.26",
+        "dest-filename": "http2-server-11.0.26.jar"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/org/eclipse/jetty/http2/http2-server/11.0.26/http2-server-11.0.26.pom",
+        "sha256": "4cc7084ecad94ad6c383b2e417ae7f87dfd062661d809b0d05450fc9621eea45",
+        "dest": "offline-repo/org/eclipse/jetty/http2/http2-server/11.0.26",
+        "dest-filename": "http2-server-11.0.26.pom"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/org/eclipse/jetty/jetty-alpn-client/11.0.26/jetty-alpn-client-11.0.26.jar",
+        "sha256": "00cae1113d6051aa15f3259c96def9064793756dc62c5f1ae2363b16c55b533f",
+        "dest": "offline-repo/org/eclipse/jetty/jetty-alpn-client/11.0.26",
+        "dest-filename": "jetty-alpn-client-11.0.26.jar"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/org/eclipse/jetty/jetty-alpn-client/11.0.26/jetty-alpn-client-11.0.26.pom",
+        "sha256": "393eec82190a3e5081c440c49d02e5410b6479bd79c11f1ee5701a28ce1996a4",
+        "dest": "offline-repo/org/eclipse/jetty/jetty-alpn-client/11.0.26",
+        "dest-filename": "jetty-alpn-client-11.0.26.pom"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/org/eclipse/jetty/jetty-alpn-java-client/11.0.26/jetty-alpn-java-client-11.0.26.jar",
+        "sha256": "451292e8b12ffc27f7a8768146f67e82cc05db2a56191ec8573f741ce879e0f3",
+        "dest": "offline-repo/org/eclipse/jetty/jetty-alpn-java-client/11.0.26",
+        "dest-filename": "jetty-alpn-java-client-11.0.26.jar"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/org/eclipse/jetty/jetty-alpn-java-client/11.0.26/jetty-alpn-java-client-11.0.26.pom",
+        "sha256": "a39f79d9ba8bb2c99c9ff0c9b0e0051b865c9fa0bac976b44e5c16390c5f473e",
+        "dest": "offline-repo/org/eclipse/jetty/jetty-alpn-java-client/11.0.26",
+        "dest-filename": "jetty-alpn-java-client-11.0.26.pom"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/org/eclipse/jetty/jetty-alpn-java-server/11.0.26/jetty-alpn-java-server-11.0.26.jar",
+        "sha256": "7c71d3dd4abc9e26b2259dbf3afaa5c794f12ab957f5b36b6b3366b5a08dd8a3",
+        "dest": "offline-repo/org/eclipse/jetty/jetty-alpn-java-server/11.0.26",
+        "dest-filename": "jetty-alpn-java-server-11.0.26.jar"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/org/eclipse/jetty/jetty-alpn-java-server/11.0.26/jetty-alpn-java-server-11.0.26.pom",
+        "sha256": "a8ae59d4f9d38f0fe0584c4fd4d37a7791378d3c18db7f95006d2119a7c277f8",
+        "dest": "offline-repo/org/eclipse/jetty/jetty-alpn-java-server/11.0.26",
+        "dest-filename": "jetty-alpn-java-server-11.0.26.pom"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/org/eclipse/jetty/jetty-alpn-parent/11.0.26/jetty-alpn-parent-11.0.26.pom",
+        "sha256": "3bd067ea250f20a437bd59b4f4d020310ef4e35da203d219f93c231441140d7c",
+        "dest": "offline-repo/org/eclipse/jetty/jetty-alpn-parent/11.0.26",
+        "dest-filename": "jetty-alpn-parent-11.0.26.pom"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/org/eclipse/jetty/jetty-alpn-server/11.0.26/jetty-alpn-server-11.0.26.jar",
+        "sha256": "7aeedec0a6304ac02b2c3d4152f6de9bd14bf6007ec3e13ea73e3fb3d20d0154",
+        "dest": "offline-repo/org/eclipse/jetty/jetty-alpn-server/11.0.26",
+        "dest-filename": "jetty-alpn-server-11.0.26.jar"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/org/eclipse/jetty/jetty-alpn-server/11.0.26/jetty-alpn-server-11.0.26.pom",
+        "sha256": "e17f34dd777be01da27fe498fb4dbbceacfa6628e75c3a8453af271a85f0820a",
+        "dest": "offline-repo/org/eclipse/jetty/jetty-alpn-server/11.0.26",
+        "dest-filename": "jetty-alpn-server-11.0.26.pom"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/org/eclipse/jetty/jetty-bom/11.0.26/jetty-bom-11.0.26.pom",
+        "sha256": "232a9fd682e5c5bc82c1a463ef434c806240e62f5c1f9a167c0ad69d15d9fd64",
+        "dest": "offline-repo/org/eclipse/jetty/jetty-bom/11.0.26",
+        "dest-filename": "jetty-bom-11.0.26.pom"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/org/eclipse/jetty/jetty-client/11.0.26/jetty-client-11.0.26.jar",
+        "sha256": "77da3e1dbb0d0f288f8629d7ba2f71e80aebb8f218a5dcfa888278c7fa5e04fd",
+        "dest": "offline-repo/org/eclipse/jetty/jetty-client/11.0.26",
+        "dest-filename": "jetty-client-11.0.26.jar"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/org/eclipse/jetty/jetty-client/11.0.26/jetty-client-11.0.26.pom",
+        "sha256": "14ed2b9bddef5ad679af7b91c50f3ef5b7f00d958ac3915fa2fb6d68bea1ad21",
+        "dest": "offline-repo/org/eclipse/jetty/jetty-client/11.0.26",
+        "dest-filename": "jetty-client-11.0.26.pom"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/org/eclipse/jetty/jetty-http/11.0.26/jetty-http-11.0.26.jar",
+        "sha256": "de738c8cfd5701627b5373c42376453beb8276f989d75e5258e3b1ffe217e938",
+        "dest": "offline-repo/org/eclipse/jetty/jetty-http/11.0.26",
+        "dest-filename": "jetty-http-11.0.26.jar"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/org/eclipse/jetty/jetty-http/11.0.26/jetty-http-11.0.26.pom",
+        "sha256": "bd3699b46c6ad6789446774be783d7a6bfe890becc45531026c443ead7561208",
+        "dest": "offline-repo/org/eclipse/jetty/jetty-http/11.0.26",
+        "dest-filename": "jetty-http-11.0.26.pom"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/org/eclipse/jetty/jetty-io/11.0.26/jetty-io-11.0.26.jar",
+        "sha256": "ce0ef76071e361d97f102e5cb48928b3cc66ac899d12be3ef0af8d06b4f768a1",
+        "dest": "offline-repo/org/eclipse/jetty/jetty-io/11.0.26",
+        "dest-filename": "jetty-io-11.0.26.jar"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/org/eclipse/jetty/jetty-io/11.0.26/jetty-io-11.0.26.pom",
+        "sha256": "760b6e22e0a361646bb99e2050eaa5a202a0712817a782fe67cce2b6bf46b428",
+        "dest": "offline-repo/org/eclipse/jetty/jetty-io/11.0.26",
+        "dest-filename": "jetty-io-11.0.26.pom"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/org/eclipse/jetty/jetty-project/11.0.26/jetty-project-11.0.26.pom",
+        "sha256": "542eb281334ba4867e6eb052b8192cfbb878a951066f6d704e332d70b1e33a53",
+        "dest": "offline-repo/org/eclipse/jetty/jetty-project/11.0.26",
+        "dest-filename": "jetty-project-11.0.26.pom"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/org/eclipse/jetty/jetty-proxy/11.0.26/jetty-proxy-11.0.26.jar",
+        "sha256": "c5caa121f7a78574c25b33f65c82ed6f1ffbb7f683777653d1ebe4460d3f10da",
+        "dest": "offline-repo/org/eclipse/jetty/jetty-proxy/11.0.26",
+        "dest-filename": "jetty-proxy-11.0.26.jar"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/org/eclipse/jetty/jetty-proxy/11.0.26/jetty-proxy-11.0.26.pom",
+        "sha256": "06fd1a5306f961dde9e6cec94ef78a100a15954ec27471c45436bcbf93fbb15e",
+        "dest": "offline-repo/org/eclipse/jetty/jetty-proxy/11.0.26",
+        "dest-filename": "jetty-proxy-11.0.26.pom"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/org/eclipse/jetty/jetty-security/11.0.26/jetty-security-11.0.26.jar",
+        "sha256": "1f0a1b58304741f243e2f6ac694e6506b1e26bb079cfc2baaa3f2a6ed4bf2d9f",
+        "dest": "offline-repo/org/eclipse/jetty/jetty-security/11.0.26",
+        "dest-filename": "jetty-security-11.0.26.jar"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/org/eclipse/jetty/jetty-security/11.0.26/jetty-security-11.0.26.pom",
+        "sha256": "604b57a6a975e1c5d03392ba366cce09b3b1d3ac2bdd9f35f56a1ab9f2601bcb",
+        "dest": "offline-repo/org/eclipse/jetty/jetty-security/11.0.26",
+        "dest-filename": "jetty-security-11.0.26.pom"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/org/eclipse/jetty/jetty-server/11.0.26/jetty-server-11.0.26.jar",
+        "sha256": "3cc3b203b96c7115151ea94cad8af43c0914bfb6fe20cf2ca8378ec6822fa471",
+        "dest": "offline-repo/org/eclipse/jetty/jetty-server/11.0.26",
+        "dest-filename": "jetty-server-11.0.26.jar"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/org/eclipse/jetty/jetty-server/11.0.26/jetty-server-11.0.26.pom",
+        "sha256": "7f517b55f4047788a6df6ece552bf5ff36b418fedbdf2321e5d1fd6e1ffbe49d",
+        "dest": "offline-repo/org/eclipse/jetty/jetty-server/11.0.26",
+        "dest-filename": "jetty-server-11.0.26.pom"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/org/eclipse/jetty/jetty-servlet/11.0.26/jetty-servlet-11.0.26.jar",
+        "sha256": "c09469f1045f9e207732692b3bc56e8fe4d0599de52d3bd593927c4a9060e679",
+        "dest": "offline-repo/org/eclipse/jetty/jetty-servlet/11.0.26",
+        "dest-filename": "jetty-servlet-11.0.26.jar"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/org/eclipse/jetty/jetty-servlet/11.0.26/jetty-servlet-11.0.26.pom",
+        "sha256": "7c96a42e026ff3fae412ca3339f1480ae447208ee69a6b819f2040e6617c15a6",
+        "dest": "offline-repo/org/eclipse/jetty/jetty-servlet/11.0.26",
+        "dest-filename": "jetty-servlet-11.0.26.pom"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/org/eclipse/jetty/jetty-servlets/11.0.26/jetty-servlets-11.0.26.jar",
+        "sha256": "535c0b8ac57e5c1fbcdeb9c200dac5c01d38421034d4d7cffc948bb3ad6f6f09",
+        "dest": "offline-repo/org/eclipse/jetty/jetty-servlets/11.0.26",
+        "dest-filename": "jetty-servlets-11.0.26.jar"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/org/eclipse/jetty/jetty-servlets/11.0.26/jetty-servlets-11.0.26.pom",
+        "sha256": "fe86d85e31ffc77b4e48a22fa27ea84787dd556b8934bbccabb2696bf88aef90",
+        "dest": "offline-repo/org/eclipse/jetty/jetty-servlets/11.0.26",
+        "dest-filename": "jetty-servlets-11.0.26.pom"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/org/eclipse/jetty/jetty-util/11.0.26/jetty-util-11.0.26.jar",
+        "sha256": "1b61b875a6d40e8fd44cffb307bdb66f3459370a152a50a092a698c3737eeca9",
+        "dest": "offline-repo/org/eclipse/jetty/jetty-util/11.0.26",
+        "dest-filename": "jetty-util-11.0.26.jar"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/org/eclipse/jetty/jetty-util/11.0.26/jetty-util-11.0.26.pom",
+        "sha256": "35fc3626cc21382ecb13e143c7684977213f69d2d67daff8ffe53d1eb45a40c5",
+        "dest": "offline-repo/org/eclipse/jetty/jetty-util/11.0.26",
+        "dest-filename": "jetty-util-11.0.26.pom"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/org/eclipse/jetty/jetty-webapp/11.0.26/jetty-webapp-11.0.26.jar",
+        "sha256": "fe45152f8b84be3563abafd6c0b995e13b9a685799adf8b2e57ac6401edaeed1",
+        "dest": "offline-repo/org/eclipse/jetty/jetty-webapp/11.0.26",
+        "dest-filename": "jetty-webapp-11.0.26.jar"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/org/eclipse/jetty/jetty-webapp/11.0.26/jetty-webapp-11.0.26.pom",
+        "sha256": "8caf7caa089841f8de4b10004c588ec28ace145deaaae6fc813aee09d061b242",
+        "dest": "offline-repo/org/eclipse/jetty/jetty-webapp/11.0.26",
+        "dest-filename": "jetty-webapp-11.0.26.pom"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/org/eclipse/jetty/jetty-xml/11.0.26/jetty-xml-11.0.26.jar",
+        "sha256": "16fa7061a52d6052f4e1ed64dd1d61601d210bddc9ed6dbde8621b0edb7beb1f",
+        "dest": "offline-repo/org/eclipse/jetty/jetty-xml/11.0.26",
+        "dest-filename": "jetty-xml-11.0.26.jar"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/org/eclipse/jetty/jetty-xml/11.0.26/jetty-xml-11.0.26.pom",
+        "sha256": "10e24fa6b900c7530f56c6946eb515c75f196d79f080d0767e7837af01b621a9",
+        "dest": "offline-repo/org/eclipse/jetty/jetty-xml/11.0.26",
+        "dest-filename": "jetty-xml-11.0.26.pom"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/org/eclipse/jetty/toolchain/jetty-jakarta-servlet-api/5.0.2/jetty-jakarta-servlet-api-5.0.2.jar",
+        "sha256": "efb20997729f32bfa6c8a8319037c353f7ad460d5d49f336bf232998ea2358db",
+        "dest": "offline-repo/org/eclipse/jetty/toolchain/jetty-jakarta-servlet-api/5.0.2",
+        "dest-filename": "jetty-jakarta-servlet-api-5.0.2.jar"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/org/eclipse/jetty/toolchain/jetty-jakarta-servlet-api/5.0.2/jetty-jakarta-servlet-api-5.0.2.pom",
+        "sha256": "83ecb93e61d6bd9c8c81fc25cdcad4a7738dc7b2c08829d1722863ee469a488a",
+        "dest": "offline-repo/org/eclipse/jetty/toolchain/jetty-jakarta-servlet-api/5.0.2",
+        "dest-filename": "jetty-jakarta-servlet-api-5.0.2.pom"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/org/eclipse/jetty/toolchain/jetty-toolchain/1.6/jetty-toolchain-1.6.pom",
+        "sha256": "45563f1175d9859c1c066a0980fbdb9f6bb4c6d3c12e05d89579bb1783f47b6c",
+        "dest": "offline-repo/org/eclipse/jetty/toolchain/jetty-toolchain/1.6",
+        "dest-filename": "jetty-toolchain-1.6.pom"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/org/eclipse/parsson/parsson/1.1.7/parsson-1.1.7-sources.jar",
+        "sha256": "713a473593782f3500e4fe829fb9b0d282e72cc67970ddbea4447fe93d045511",
+        "dest": "offline-repo/org/eclipse/parsson/parsson/1.1.7",
+        "dest-filename": "parsson-1.1.7-sources.jar"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/org/eclipse/parsson/parsson/1.1.7/parsson-1.1.7.jar",
+        "sha256": "c21db018f8ac6cf79893f1af77f1cd337937bd12ae6fa3d4b10f5a00819ee56c",
+        "dest": "offline-repo/org/eclipse/parsson/parsson/1.1.7",
+        "dest-filename": "parsson-1.1.7.jar"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/org/eclipse/parsson/parsson/1.1.7/parsson-1.1.7.pom",
+        "sha256": "aeb404e7f0c14a76ecc8ba6e21ecd92f80f7c10402a446ff5d9c31d50f08e2d3",
+        "dest": "offline-repo/org/eclipse/parsson/parsson/1.1.7",
+        "dest-filename": "parsson-1.1.7.pom"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/org/eclipse/parsson/project/1.1.7/project-1.1.7.pom",
+        "sha256": "af5ef5a13ddd78dc0ba11521dc83a12a4572b513c82f101bb310f1186c5c714d",
+        "dest": "offline-repo/org/eclipse/parsson/project/1.1.7",
+        "dest-filename": "project-1.1.7.pom"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/org/hamcrest/hamcrest-core/2.2/hamcrest-core-2.2.jar",
+        "sha256": "094f5d92b4b7d9c8a2bf53cc69d356243ae89c3499457bcb4b92f7ed3bf95879",
+        "dest": "offline-repo/org/hamcrest/hamcrest-core/2.2",
+        "dest-filename": "hamcrest-core-2.2.jar"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/org/hamcrest/hamcrest-core/2.2/hamcrest-core-2.2.pom",
+        "sha256": "f7fde2fff5101a5fc3a39e28810b911c2da202ddc2bd50765f89e7c6ff8ce7dd",
+        "dest": "offline-repo/org/hamcrest/hamcrest-core/2.2",
+        "dest-filename": "hamcrest-core-2.2.pom"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/org/hamcrest/hamcrest/2.2/hamcrest-2.2.jar",
+        "sha256": "5e62846a89f05cd78cd9c1a553f340d002458380c320455dd1f8fc5497a8a1c1",
+        "dest": "offline-repo/org/hamcrest/hamcrest/2.2",
+        "dest-filename": "hamcrest-2.2.jar"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/org/hamcrest/hamcrest/2.2/hamcrest-2.2.pom",
+        "sha256": "b36137376c4b3fcf76dc337e2a1bc5b691a2ac1aa966ab5d26209a93812fa57d",
+        "dest": "offline-repo/org/hamcrest/hamcrest/2.2",
+        "dest-filename": "hamcrest-2.2.pom"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/org/infinispan/infinispan-bom/11.0.19.Final/infinispan-bom-11.0.19.Final.pom",
+        "sha256": "3a606fd2b5f77fdf75acf335e5badd467c42405b11f268e73c17eb92433e5a11",
+        "dest": "offline-repo/org/infinispan/infinispan-bom/11.0.19.Final",
+        "dest-filename": "infinispan-bom-11.0.19.Final.pom"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/org/infinispan/infinispan-build-configuration-parent/11.0.19.Final/infinispan-build-configuration-parent-11.0.19.Final.pom",
+        "sha256": "120860c56a4d77bcc1223cbae740eeb26f2f9355d49a17d5f165800ee0afaa7a",
+        "dest": "offline-repo/org/infinispan/infinispan-build-configuration-parent/11.0.19.Final",
+        "dest-filename": "infinispan-build-configuration-parent-11.0.19.Final.pom"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/org/jacoco/org.jacoco.agent/0.8.13/org.jacoco.agent-0.8.13.jar",
+        "sha256": "9db3c9d5d74fa870b261b64a3082412e1bd6e22e9fa98f4737b1bff8af9cc64d",
+        "dest": "offline-repo/org/jacoco/org.jacoco.agent/0.8.13",
+        "dest-filename": "org.jacoco.agent-0.8.13.jar"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/org/jacoco/org.jacoco.agent/0.8.13/org.jacoco.agent-0.8.13.pom",
+        "sha256": "6aeb947fdf3ccf5425c9dab8d683d6bbe30f0928c45a702e62558c6e55e644b7",
+        "dest": "offline-repo/org/jacoco/org.jacoco.agent/0.8.13",
+        "dest-filename": "org.jacoco.agent-0.8.13.pom"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/org/jacoco/org.jacoco.ant/0.8.13/org.jacoco.ant-0.8.13-nodeps.jar",
+        "sha256": "a1705e3b1e14a86e7fe390192014af42076b730256130b4be40720e36ddd3f32",
+        "dest": "offline-repo/org/jacoco/org.jacoco.ant/0.8.13",
+        "dest-filename": "org.jacoco.ant-0.8.13-nodeps.jar"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/org/jacoco/org.jacoco.ant/0.8.13/org.jacoco.ant-0.8.13.pom",
+        "sha256": "238b423d5c6e650f4b40f1754f8da26100c7a73633e5dd51288c73807463ef8e",
+        "dest": "offline-repo/org/jacoco/org.jacoco.ant/0.8.13",
+        "dest-filename": "org.jacoco.ant-0.8.13.pom"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/org/jacoco/org.jacoco.build/0.8.13/org.jacoco.build-0.8.13.pom",
+        "sha256": "994c3ae1cfca6765968fe3ede4f379986aeb2e7eb51a2014caa4a09d71a8f4a3",
+        "dest": "offline-repo/org/jacoco/org.jacoco.build/0.8.13",
+        "dest-filename": "org.jacoco.build-0.8.13.pom"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/org/jacoco/org.jacoco.core/0.8.13/org.jacoco.core-0.8.13.jar",
+        "sha256": "514c23df6cfd015d7d83c10a792e35ab68a7b7e82f3d6a3a4481762c132e33a9",
+        "dest": "offline-repo/org/jacoco/org.jacoco.core/0.8.13",
+        "dest-filename": "org.jacoco.core-0.8.13.jar"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/org/jacoco/org.jacoco.core/0.8.13/org.jacoco.core-0.8.13.pom",
+        "sha256": "ef7ff6177cd9701d505efe82f4dd4fea5e5f72cb047ac2b4f3caa2b416da0f4f",
+        "dest": "offline-repo/org/jacoco/org.jacoco.core/0.8.13",
+        "dest-filename": "org.jacoco.core-0.8.13.pom"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/org/jacoco/org.jacoco.report/0.8.13/org.jacoco.report-0.8.13.jar",
+        "sha256": "8133280a0aa44358be9d136b52370342f455ccb944aae07438220a77662578a2",
+        "dest": "offline-repo/org/jacoco/org.jacoco.report/0.8.13",
+        "dest-filename": "org.jacoco.report-0.8.13.jar"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/org/jacoco/org.jacoco.report/0.8.13/org.jacoco.report-0.8.13.pom",
+        "sha256": "1010653a9000c7eaa856a271f84d071ff46dea7a2375b84a8ad9a23b3e653ce8",
+        "dest": "offline-repo/org/jacoco/org.jacoco.report/0.8.13",
+        "dest-filename": "org.jacoco.report-0.8.13.pom"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/org/jboss/jboss-parent/36/jboss-parent-36.pom",
+        "sha256": "000dd616298aebd21a9d5731874df083d7298424b91e037b73cbdd07ebc83e0e",
+        "dest": "offline-repo/org/jboss/jboss-parent/36",
+        "dest-filename": "jboss-parent-36.pom"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/org/jetbrains/annotations/24.1.0/annotations-24.1.0.jar",
+        "sha256": "27a770dc7ce50500918bb8c3c0660c98290630ec796b5e3cf6b90f403b3033c6",
+        "dest": "offline-repo/org/jetbrains/annotations/24.1.0",
+        "dest-filename": "annotations-24.1.0.jar"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/org/jetbrains/annotations/24.1.0/annotations-24.1.0.pom",
+        "sha256": "2e37fd7020a4364b9e5d9f77c5b6742a3bea927dd560ca1e390dc815c9c50820",
+        "dest": "offline-repo/org/jetbrains/annotations/24.1.0",
+        "dest-filename": "annotations-24.1.0.pom"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/org/jmockit/jmockit/1.50/jmockit-1.50.jar",
+        "sha256": "85223f0446d30c399eda2186e2b370829efa22cc5fc47de540792bd07143cc87",
+        "dest": "offline-repo/org/jmockit/jmockit/1.50",
+        "dest-filename": "jmockit-1.50.jar"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/org/jmockit/jmockit/1.50/jmockit-1.50.pom",
+        "sha256": "8f7a55f670ea92b5af02a7023def793b665bdc2017c8710bdb5add7d18bf60e0",
+        "dest": "offline-repo/org/jmockit/jmockit/1.50",
+        "dest-filename": "jmockit-1.50.pom"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/org/jspecify/jspecify/1.0.0/jspecify-1.0.0.jar",
+        "sha256": "1fad6e6be7557781e4d33729d49ae1cdc8fdda6fe477bb0cc68ce351eafdfbab",
+        "dest": "offline-repo/org/jspecify/jspecify/1.0.0",
+        "dest-filename": "jspecify-1.0.0.jar"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/org/jspecify/jspecify/1.0.0/jspecify-1.0.0.pom",
+        "sha256": "cdab929a3b95211f43d2090c5e2d0dfe8465960e378bc32b35841dab324433a6",
+        "dest": "offline-repo/org/jspecify/jspecify/1.0.0",
+        "dest-filename": "jspecify-1.0.0.pom"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/org/junit/junit-bom/5.10.2/junit-bom-5.10.2.pom",
+        "sha256": "169dd904a4b0f6520cffe658cc62292bfe9f3c14a989fa92120724cde43a9968",
+        "dest": "offline-repo/org/junit/junit-bom/5.10.2",
+        "dest-filename": "junit-bom-5.10.2.pom"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/org/junit/junit-bom/5.11.4/junit-bom-5.11.4.pom",
+        "sha256": "19d4b747b204805325b6334553296f986562277a4ac1cb5e593a5e4c4f5e4115",
+        "dest": "offline-repo/org/junit/junit-bom/5.11.4",
+        "dest-filename": "junit-bom-5.11.4.pom"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/org/junit/junit-bom/5.12.2/junit-bom-5.12.2.pom",
+        "sha256": "cef80fec86454f6806bfb0df24669b5c6f32e2cb728539ea859f47dfdc9bbc17",
+        "dest": "offline-repo/org/junit/junit-bom/5.12.2",
+        "dest-filename": "junit-bom-5.12.2.pom"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/org/junit/junit-bom/5.13.0/junit-bom-5.13.0.pom",
+        "sha256": "d48f54bc0598dab0e91a0d975c7d7c954666eac4fee63941876e3f92ea1e59c6",
+        "dest": "offline-repo/org/junit/junit-bom/5.13.0",
+        "dest-filename": "junit-bom-5.13.0.pom"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/org/junit/junit-bom/5.13.1/junit-bom-5.13.1.pom",
+        "sha256": "fa68451ea830572ed43ffe51d75b6a05f7a5e665a602a51f49d6be02063a65f3",
+        "dest": "offline-repo/org/junit/junit-bom/5.13.1",
+        "dest-filename": "junit-bom-5.13.1.pom"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/org/junit/junit-bom/5.13.4/junit-bom-5.13.4.pom",
+        "sha256": "d7a08a99b2502f0bb68cd4e1f984f0bf69324aaa208bd0f73366c03fc3548a42",
+        "dest": "offline-repo/org/junit/junit-bom/5.13.4",
+        "dest-filename": "junit-bom-5.13.4.pom"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/org/junit/junit-bom/5.14.0/junit-bom-5.14.0.pom",
+        "sha256": "f5aa47b366483e8d1f9bef10e67a0c66f66afc0f331c9f966b1310bad60d0f6f",
+        "dest": "offline-repo/org/junit/junit-bom/5.14.0",
+        "dest-filename": "junit-bom-5.14.0.pom"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/org/junit/junit-bom/5.14.2/junit-bom-5.14.2.pom",
+        "sha256": "ed2dcc7855bd460bccc93a1bf0c962e63b566ff7d8f1ded0f1f2593ba8183aaf",
+        "dest": "offline-repo/org/junit/junit-bom/5.14.2",
+        "dest-filename": "junit-bom-5.14.2.pom"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/org/junit/junit-bom/5.9.3/junit-bom-5.9.3.pom",
+        "sha256": "4d0329cd9e72f2420e5ca15724cbfe6ffa6e5fd2888361516271190fdc342ed7",
+        "dest": "offline-repo/org/junit/junit-bom/5.9.3",
+        "dest-filename": "junit-bom-5.9.3.pom"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/org/junit/jupiter/junit-jupiter-api/5.14.2/junit-jupiter-api-5.14.2.jar",
+        "sha256": "704cda1857316bb791199b1a1bf8173b0778b938a8445c85be1154c5f8813a0a",
+        "dest": "offline-repo/org/junit/jupiter/junit-jupiter-api/5.14.2",
+        "dest-filename": "junit-jupiter-api-5.14.2.jar"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/org/junit/jupiter/junit-jupiter-api/5.14.2/junit-jupiter-api-5.14.2.pom",
+        "sha256": "357bea0adf15e03ac2c8eadf2045b934250faf84809409963599bcf475deb338",
+        "dest": "offline-repo/org/junit/jupiter/junit-jupiter-api/5.14.2",
+        "dest-filename": "junit-jupiter-api-5.14.2.pom"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/org/junit/jupiter/junit-jupiter-engine/5.14.2/junit-jupiter-engine-5.14.2.jar",
+        "sha256": "024d9b06d31b90fb9c5a7c0bc62cfa2d49c673a68a7a75be9b52548ba6283509",
+        "dest": "offline-repo/org/junit/jupiter/junit-jupiter-engine/5.14.2",
+        "dest-filename": "junit-jupiter-engine-5.14.2.jar"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/org/junit/jupiter/junit-jupiter-engine/5.14.2/junit-jupiter-engine-5.14.2.pom",
+        "sha256": "da3fd80cc1e16225902880c3c1707f3b895a11da9c6233084a04b395c0e1fd01",
+        "dest": "offline-repo/org/junit/jupiter/junit-jupiter-engine/5.14.2",
+        "dest-filename": "junit-jupiter-engine-5.14.2.pom"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/org/junit/jupiter/junit-jupiter-migrationsupport/5.14.2/junit-jupiter-migrationsupport-5.14.2.jar",
+        "sha256": "112db202ceb4768aef25c6b2324f9ae359e841c31825f41d33180503d9fa5351",
+        "dest": "offline-repo/org/junit/jupiter/junit-jupiter-migrationsupport/5.14.2",
+        "dest-filename": "junit-jupiter-migrationsupport-5.14.2.jar"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/org/junit/jupiter/junit-jupiter-migrationsupport/5.14.2/junit-jupiter-migrationsupport-5.14.2.pom",
+        "sha256": "28f033ecd8bb5b73889e7cff83b771cfebd177ca3498265af59f5858712fa046",
+        "dest": "offline-repo/org/junit/jupiter/junit-jupiter-migrationsupport/5.14.2",
+        "dest-filename": "junit-jupiter-migrationsupport-5.14.2.pom"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/org/junit/jupiter/junit-jupiter-params/5.14.2/junit-jupiter-params-5.14.2.jar",
+        "sha256": "06d8673ab16174117ebaea7cc9dc08809db7a394f5d93efd240362d883d01df0",
+        "dest": "offline-repo/org/junit/jupiter/junit-jupiter-params/5.14.2",
+        "dest-filename": "junit-jupiter-params-5.14.2.jar"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/org/junit/jupiter/junit-jupiter-params/5.14.2/junit-jupiter-params-5.14.2.pom",
+        "sha256": "0ae28b9bde4c5bd60255e09beef1915c07ef2f981d3b8f47c8b48879518916e6",
+        "dest": "offline-repo/org/junit/jupiter/junit-jupiter-params/5.14.2",
+        "dest-filename": "junit-jupiter-params-5.14.2.pom"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/org/junit/platform/junit-platform-commons/1.14.2/junit-platform-commons-1.14.2.jar",
+        "sha256": "9117f9aadc663ac550ae5e81d8d3ab9f1e09bb2e34c16e60a1eb1633a17bcc06",
+        "dest": "offline-repo/org/junit/platform/junit-platform-commons/1.14.2",
+        "dest-filename": "junit-platform-commons-1.14.2.jar"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/org/junit/platform/junit-platform-commons/1.14.2/junit-platform-commons-1.14.2.pom",
+        "sha256": "6faa6714bb8b6f857b1b3ed3b61cf910ebfdad93f2583279d3a4fd45655af9c5",
+        "dest": "offline-repo/org/junit/platform/junit-platform-commons/1.14.2",
+        "dest-filename": "junit-platform-commons-1.14.2.pom"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/org/junit/platform/junit-platform-engine/1.14.2/junit-platform-engine-1.14.2.jar",
+        "sha256": "5a45c430763a26c6c55471e192d8afbb6443956bc116b7e6796b8d789a5a146d",
+        "dest": "offline-repo/org/junit/platform/junit-platform-engine/1.14.2",
+        "dest-filename": "junit-platform-engine-1.14.2.jar"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/org/junit/platform/junit-platform-engine/1.14.2/junit-platform-engine-1.14.2.pom",
+        "sha256": "936aa5a7b1df583973a3227fcbdb95ea74e31e1beb18ea86992ec90653f0a86a",
+        "dest": "offline-repo/org/junit/platform/junit-platform-engine/1.14.2",
+        "dest-filename": "junit-platform-engine-1.14.2.pom"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/org/junit/platform/junit-platform-launcher/1.14.2/junit-platform-launcher-1.14.2.jar",
+        "sha256": "1dfc577620dd131e83765f662acaa109a2df5752a0399f034c868ac873323af2",
+        "dest": "offline-repo/org/junit/platform/junit-platform-launcher/1.14.2",
+        "dest-filename": "junit-platform-launcher-1.14.2.jar"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/org/junit/platform/junit-platform-launcher/1.14.2/junit-platform-launcher-1.14.2.pom",
+        "sha256": "0459fc35a3343ebfea78eb7932fa41ece76d832437035300b048e7a42e80e709",
+        "dest": "offline-repo/org/junit/platform/junit-platform-launcher/1.14.2",
+        "dest-filename": "junit-platform-launcher-1.14.2.pom"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/org/junit/platform/junit-platform-suite-api/1.14.2/junit-platform-suite-api-1.14.2.jar",
+        "sha256": "91db3c7f67dd52ad50747430f3a0d0415a887d5ad22be406e891e2f55a1856ea",
+        "dest": "offline-repo/org/junit/platform/junit-platform-suite-api/1.14.2",
+        "dest-filename": "junit-platform-suite-api-1.14.2.jar"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/org/junit/platform/junit-platform-suite-api/1.14.2/junit-platform-suite-api-1.14.2.pom",
+        "sha256": "83059a0d1db0174b10620443d42a61d63fe2b27dc5f88319b25a2a819ee84de4",
+        "dest": "offline-repo/org/junit/platform/junit-platform-suite-api/1.14.2",
+        "dest-filename": "junit-platform-suite-api-1.14.2.pom"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/org/junit/platform/junit-platform-suite-commons/1.14.2/junit-platform-suite-commons-1.14.2.jar",
+        "sha256": "1841c9019eae314bf4e1132ad2e8e708deac7c28e90f26a50e0a2ac0808de157",
+        "dest": "offline-repo/org/junit/platform/junit-platform-suite-commons/1.14.2",
+        "dest-filename": "junit-platform-suite-commons-1.14.2.jar"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/org/junit/platform/junit-platform-suite-commons/1.14.2/junit-platform-suite-commons-1.14.2.pom",
+        "sha256": "16c4ac8c13d9269c1545b6a1cbb36e220d834141278dec9adda8bc7c0fccffa4",
+        "dest": "offline-repo/org/junit/platform/junit-platform-suite-commons/1.14.2",
+        "dest-filename": "junit-platform-suite-commons-1.14.2.pom"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/org/junit/platform/junit-platform-suite-engine/1.14.2/junit-platform-suite-engine-1.14.2.jar",
+        "sha256": "4712b017d46504242a697310fd45cc3e0f4ed2469c570fff3e1f711f83e53fe1",
+        "dest": "offline-repo/org/junit/platform/junit-platform-suite-engine/1.14.2",
+        "dest-filename": "junit-platform-suite-engine-1.14.2.jar"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/org/junit/platform/junit-platform-suite-engine/1.14.2/junit-platform-suite-engine-1.14.2.pom",
+        "sha256": "37801229ea0ec38d41affd5e890d3cfe92478867afe5196e85a1466ce9f7417f",
+        "dest": "offline-repo/org/junit/platform/junit-platform-suite-engine/1.14.2",
+        "dest-filename": "junit-platform-suite-engine-1.14.2.pom"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/org/junit/platform/junit-platform-suite/1.14.2/junit-platform-suite-1.14.2.jar",
+        "sha256": "88c824bd93569427363bb0be205a68b8a4f67d27c106d45c66e91258a5808425",
+        "dest": "offline-repo/org/junit/platform/junit-platform-suite/1.14.2",
+        "dest-filename": "junit-platform-suite-1.14.2.jar"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/org/junit/platform/junit-platform-suite/1.14.2/junit-platform-suite-1.14.2.pom",
+        "sha256": "6f4e8cb814e924a7311a554bd08117856fc519f38c04d11ee6f9a892bd9fedd2",
+        "dest": "offline-repo/org/junit/platform/junit-platform-suite/1.14.2",
+        "dest-filename": "junit-platform-suite-1.14.2.pom"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/org/junit/vintage/junit-vintage-engine/5.14.2/junit-vintage-engine-5.14.2.jar",
+        "sha256": "472057ae4812608d6781b33075566d59e40346f35d871a52fd2979f6e110f109",
+        "dest": "offline-repo/org/junit/vintage/junit-vintage-engine/5.14.2",
+        "dest-filename": "junit-vintage-engine-5.14.2.jar"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/org/junit/vintage/junit-vintage-engine/5.14.2/junit-vintage-engine-5.14.2.pom",
+        "sha256": "2abca2be146e219d74da39806d298f7b65de187b9a99792ecedb845904de13dd",
+        "dest": "offline-repo/org/junit/vintage/junit-vintage-engine/5.14.2",
+        "dest-filename": "junit-vintage-engine-5.14.2.pom"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/org/objenesis/objenesis-parent/3.4/objenesis-parent-3.4.pom",
+        "sha256": "cb1f43d298cc854bb55b993d330017db4a94c6609982da810f039373fc6254a6",
+        "dest": "offline-repo/org/objenesis/objenesis-parent/3.4",
+        "dest-filename": "objenesis-parent-3.4.pom"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/org/objenesis/objenesis/3.4/objenesis-3.4.jar",
+        "sha256": "95488102feaf2e2858adf6b299353677dac6c15294006f8ed1c5556f8e3cd251",
+        "dest": "offline-repo/org/objenesis/objenesis/3.4",
+        "dest-filename": "objenesis-3.4.jar"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/org/objenesis/objenesis/3.4/objenesis-3.4.pom",
+        "sha256": "6017ec0c1e81f73d9a12ebfc09c32823cd075e8709593714eb400e2f013d8a58",
+        "dest": "offline-repo/org/objenesis/objenesis/3.4",
+        "dest-filename": "objenesis-3.4.pom"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/org/openstreetmap/jmapviewer/jmapviewer/2.25/jmapviewer-2.25-sources.jar",
+        "sha256": "57f1917823a896138a9ab913331c31407ab75a57e64b2d56022cf4807eb03f29",
+        "dest": "offline-repo/org/openstreetmap/jmapviewer/jmapviewer/2.25",
+        "dest-filename": "jmapviewer-2.25-sources.jar"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/org/openstreetmap/jmapviewer/jmapviewer/2.25/jmapviewer-2.25.jar",
+        "sha256": "c1a933c7de786188ace592efd4998da55f7bf570c3f42215977581a94365620b",
+        "dest": "offline-repo/org/openstreetmap/jmapviewer/jmapviewer/2.25",
+        "dest-filename": "jmapviewer-2.25.jar"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/org/openstreetmap/jmapviewer/jmapviewer/2.25/jmapviewer-2.25.pom",
+        "sha256": "0f5f4143a47149b9e88a3cac7a2354efaca912a408aa269d60eb0706935fef15",
+        "dest": "offline-repo/org/openstreetmap/jmapviewer/jmapviewer/2.25",
+        "dest-filename": "jmapviewer-2.25.pom"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/org/opentest4j/opentest4j/1.3.0/opentest4j-1.3.0.jar",
+        "sha256": "48e2df636cab6563ced64dcdff8abb2355627cb236ef0bf37598682ddf742f1b",
+        "dest": "offline-repo/org/opentest4j/opentest4j/1.3.0",
+        "dest-filename": "opentest4j-1.3.0.jar"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/org/opentest4j/opentest4j/1.3.0/opentest4j-1.3.0.pom",
+        "sha256": "9bf7cffc410f3e8372c2522578df9ca56d9d43bd937e30948706c232a943b355",
+        "dest": "offline-repo/org/opentest4j/opentest4j/1.3.0",
+        "dest-filename": "opentest4j-1.3.0.pom"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/org/ow2/asm/asm-bom/9.8/asm-bom-9.8.pom",
+        "sha256": "0da1dcb226e6cdfdadb4dac591916bb917b57374674d91bd2f13003137b41520",
+        "dest": "offline-repo/org/ow2/asm/asm-bom/9.8",
+        "dest-filename": "asm-bom-9.8.pom"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/org/ow2/asm/asm-commons/9.8/asm-commons-9.8.jar",
+        "sha256": "3301a1c1cb4c59fcc5292648dac1d7c5aed4c0f067dfbe88873b8cdfe77404f4",
+        "dest": "offline-repo/org/ow2/asm/asm-commons/9.8",
+        "dest-filename": "asm-commons-9.8.jar"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/org/ow2/asm/asm-commons/9.8/asm-commons-9.8.pom",
+        "sha256": "f793e78f01f703717d09472e56cdf212fe298970c882e2116e8e549fb6d140c2",
+        "dest": "offline-repo/org/ow2/asm/asm-commons/9.8",
+        "dest-filename": "asm-commons-9.8.pom"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/org/ow2/asm/asm-tree/9.8/asm-tree-9.8.jar",
+        "sha256": "14b7880cb7c85eed101e2710432fc3ffb83275532a6a894dc4c4095d49ad59f1",
+        "dest": "offline-repo/org/ow2/asm/asm-tree/9.8",
+        "dest-filename": "asm-tree-9.8.jar"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/org/ow2/asm/asm-tree/9.8/asm-tree-9.8.pom",
+        "sha256": "7149e7faa0e191296f879aeed9209c8942d398f0698d2cca1a9c628f2e2a8f77",
+        "dest": "offline-repo/org/ow2/asm/asm-tree/9.8",
+        "dest-filename": "asm-tree-9.8.pom"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/org/ow2/asm/asm/9.7/asm-9.7.jar",
+        "sha256": "adf46d5e34940bdf148ecdd26a9ee8eea94496a72034ff7141066b3eea5c4e9d",
+        "dest": "offline-repo/org/ow2/asm/asm/9.7",
+        "dest-filename": "asm-9.7.jar"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/org/ow2/asm/asm/9.7/asm-9.7.pom",
+        "sha256": "de00115f1d84f3a0b2ee3a4b6f6192d066f86d185d67b9d1522f2c80feac5f00",
+        "dest": "offline-repo/org/ow2/asm/asm/9.7",
+        "dest-filename": "asm-9.7.pom"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/org/ow2/asm/asm/9.8/asm-9.8.jar",
+        "sha256": "876eab6a83daecad5ca67eb9fcabb063c97b5aeb8cf1fca7a989ecde17522051",
+        "dest": "offline-repo/org/ow2/asm/asm/9.8",
+        "dest-filename": "asm-9.8.jar"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/org/ow2/asm/asm/9.8/asm-9.8.pom",
+        "sha256": "c1367c3bb383d7619e7f797e38df7513885f2eef04ae7b5908f68222657b5baa",
+        "dest": "offline-repo/org/ow2/asm/asm/9.8",
+        "dest-filename": "asm-9.8.pom"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/org/ow2/ow2/1.5.1/ow2-1.5.1.pom",
+        "sha256": "321ddbb7ee6fe4f53dea6b4cd6db74154d6bfa42391c1f763b361b9f485acf05",
+        "dest": "offline-repo/org/ow2/ow2/1.5.1",
+        "dest-filename": "ow2-1.5.1.pom"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/org/pcollections/pcollections/4.0.1/pcollections-4.0.1.jar",
+        "sha256": "1f82766d7c3221930854033bebff5073ea46b43f27326074bbe15d148c18bfb3",
+        "dest": "offline-repo/org/pcollections/pcollections/4.0.1",
+        "dest-filename": "pcollections-4.0.1.jar"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/org/pcollections/pcollections/4.0.1/pcollections-4.0.1.pom",
+        "sha256": "fa3f298b50253b96e9cfb06f011c3bcc78fd9b40d8dcd25909bca04549738c71",
+        "dest": "offline-repo/org/pcollections/pcollections/4.0.1",
+        "dest-filename": "pcollections-4.0.1.pom"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/org/slf4j/slf4j-api/2.0.17/slf4j-api-2.0.17.jar",
+        "sha256": "7b751d952061954d5abfed7181c1f645d336091b679891591d63329c622eb832",
+        "dest": "offline-repo/org/slf4j/slf4j-api/2.0.17",
+        "dest-filename": "slf4j-api-2.0.17.jar"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/org/slf4j/slf4j-api/2.0.17/slf4j-api-2.0.17.pom",
+        "sha256": "150c40287f7cecdc21b9380caac98e928c4f33c023db6b348df1c5ac977026bf",
+        "dest": "offline-repo/org/slf4j/slf4j-api/2.0.17",
+        "dest-filename": "slf4j-api-2.0.17.pom"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/org/slf4j/slf4j-bom/2.0.17/slf4j-bom-2.0.17.pom",
+        "sha256": "f78d27b642b4b886eb839fc102b5cd9fe7f30f37599ffe68185be4e1609031e9",
+        "dest": "offline-repo/org/slf4j/slf4j-bom/2.0.17",
+        "dest-filename": "slf4j-bom-2.0.17.pom"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/org/slf4j/slf4j-parent/2.0.17/slf4j-parent-2.0.17.pom",
+        "sha256": "95cd71e852dfdb29126e58b7b939d57ec2b2e6024391852e0b545dee082bbf3b",
+        "dest": "offline-repo/org/slf4j/slf4j-parent/2.0.17",
+        "dest-filename": "slf4j-parent-2.0.17.pom"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/org/sonatype/oss/oss-parent/7/oss-parent-7.pom",
+        "sha256": "b51f8867c92b6a722499557fc3a1fdea77bdf9ef574722fe90ce436a29559454",
+        "dest": "offline-repo/org/sonatype/oss/oss-parent/7",
+        "dest-filename": "oss-parent-7.pom"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/org/sonatype/oss/oss-parent/9/oss-parent-9.pom",
+        "sha256": "fb40265f982548212ff82e362e59732b2187ec6f0d80182885c14ef1f982827a",
+        "dest": "offline-repo/org/sonatype/oss/oss-parent/9",
+        "dest-filename": "oss-parent-9.pom"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/org/testcontainers/testcontainers-bom/1.21.1/testcontainers-bom-1.21.1.pom",
+        "sha256": "010fbcd857ee753a98edd7ccbe3efd96327ba143f0aa0524d8abc1b5fed1fb21",
+        "dest": "offline-repo/org/testcontainers/testcontainers-bom/1.21.1",
+        "dest-filename": "testcontainers-bom-1.21.1.pom"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/org/tukaani/xz/1.11/xz-1.11-sources.jar",
+        "sha256": "aab470d8c28e718859f9c1f333ed693f926cd44d8e55851c0dda27dd4a6d568c",
+        "dest": "offline-repo/org/tukaani/xz/1.11",
+        "dest-filename": "xz-1.11-sources.jar"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/org/tukaani/xz/1.11/xz-1.11.jar",
+        "sha256": "0a4077f6aeae2865532a564807af8d30c26acc6f63b7928d93bd7ab1f2190449",
+        "dest": "offline-repo/org/tukaani/xz/1.11",
+        "dest-filename": "xz-1.11.jar"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/org/tukaani/xz/1.11/xz-1.11.pom",
+        "sha256": "7bd2fe2f145c8479824757ab76130c0815a7b55850714ef0c28b39bd5d692ca4",
+        "dest": "offline-repo/org/tukaani/xz/1.11",
+        "dest-filename": "xz-1.11.pom"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/org/webjars/npm/tag2link/2026.6.26/tag2link-2026.6.26.jar",
+        "sha256": "be4ac4e1a0be7e8740de72b623668ec4a89340f29ea5bf1f72f37c22a55eb3a3",
+        "dest": "offline-repo/org/webjars/npm/tag2link/2026.6.26",
+        "dest-filename": "tag2link-2026.6.26.jar"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/org/webjars/npm/tag2link/2026.6.26/tag2link-2026.6.26.pom",
+        "sha256": "a1aed804107125f65e0ac90292b44d48d8475c860abbde16e754926a24ac6ee7",
+        "dest": "offline-repo/org/webjars/npm/tag2link/2026.6.26",
+        "dest-filename": "tag2link-2026.6.26.pom"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/org/wiremock/wiremock/3.13.2/wiremock-3.13.2.jar",
+        "sha256": "9946c3f0ef5f8f14d83f4c38fabd392a2ff51fe28a40bd8e674d0150e93b5399",
+        "dest": "offline-repo/org/wiremock/wiremock/3.13.2",
+        "dest-filename": "wiremock-3.13.2.jar"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/org/wiremock/wiremock/3.13.2/wiremock-3.13.2.pom",
+        "sha256": "f7213462d87dcc5eae0dd0f622887a355bab236244af047f7b0ac638a8c1ef84",
+        "dest": "offline-repo/org/wiremock/wiremock/3.13.2",
+        "dest-filename": "wiremock-3.13.2.pom"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/org/xmlunit/xmlunit-core/2.11.0/xmlunit-core-2.11.0.jar",
+        "sha256": "50970e6069c21182689eb44ae9f8193970e080b6f37fc13f22aa4201cca2dfe4",
+        "dest": "offline-repo/org/xmlunit/xmlunit-core/2.11.0",
+        "dest-filename": "xmlunit-core-2.11.0.jar"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/org/xmlunit/xmlunit-core/2.11.0/xmlunit-core-2.11.0.pom",
+        "sha256": "b6ba473c8f8e98baee71963949ec47538f696fdd206289e4962f5eb4ecfe7640",
+        "dest": "offline-repo/org/xmlunit/xmlunit-core/2.11.0",
+        "dest-filename": "xmlunit-core-2.11.0.pom"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/org/xmlunit/xmlunit-legacy/2.11.0/xmlunit-legacy-2.11.0.jar",
+        "sha256": "8c924198a6dc5bcfe640bcf24607776bb4c233a1de7f07ea2562a6145dde1631",
+        "dest": "offline-repo/org/xmlunit/xmlunit-legacy/2.11.0",
+        "dest-filename": "xmlunit-legacy-2.11.0.jar"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/org/xmlunit/xmlunit-legacy/2.11.0/xmlunit-legacy-2.11.0.pom",
+        "sha256": "7cb70e8b65563f90cac8ac8a914576d78c113e35217701ace55f97ce7000efde",
+        "dest": "offline-repo/org/xmlunit/xmlunit-legacy/2.11.0",
+        "dest-filename": "xmlunit-legacy-2.11.0.pom"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/org/xmlunit/xmlunit-parent/2.11.0/xmlunit-parent-2.11.0.pom",
+        "sha256": "2effb33e41b5b0899bf4b7c8889ae20810f80c8aebee1844935758842527a4c2",
+        "dest": "offline-repo/org/xmlunit/xmlunit-parent/2.11.0",
+        "dest-filename": "xmlunit-parent-2.11.0.pom"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/org/xmlunit/xmlunit-placeholders/2.11.0/xmlunit-placeholders-2.11.0.jar",
+        "sha256": "b5fda3159f06575cc71a7c5bd3e45fb51e535aa88aef514b55103bbfe4359238",
+        "dest": "offline-repo/org/xmlunit/xmlunit-placeholders/2.11.0",
+        "dest-filename": "xmlunit-placeholders-2.11.0.jar"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/org/xmlunit/xmlunit-placeholders/2.11.0/xmlunit-placeholders-2.11.0.pom",
+        "sha256": "b9761ffcabb120bbf5e2cb7273e38742f852944f359aaf379bd52a11350f94c2",
+        "dest": "offline-repo/org/xmlunit/xmlunit-placeholders/2.11.0",
+        "dest-filename": "xmlunit-placeholders-2.11.0.pom"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/org/yaml/snakeyaml/2.4/snakeyaml-2.4.jar",
+        "sha256": "ef779af5d29a9dde8cc70ce0341f5c6f7735e23edff9685ceaa9d35359b7bb7f",
+        "dest": "offline-repo/org/yaml/snakeyaml/2.4",
+        "dest-filename": "snakeyaml-2.4.jar"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/org/yaml/snakeyaml/2.4/snakeyaml-2.4.pom",
+        "sha256": "e154a3231cd6cde68aabf274fd18964d49a9c1a5f5e9ed3bf471e9ae7bdf08e6",
+        "dest": "offline-repo/org/yaml/snakeyaml/2.4",
+        "dest-filename": "snakeyaml-2.4.pom"
+    }
+]

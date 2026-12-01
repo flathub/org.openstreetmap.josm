@@ -72,51 +72,63 @@ modules:
           url-template: https://download2.gluonhq.com/openjfx/$major.$minor.$patch/openjfx-$major.$minor.${patch}_linux-arm32_bin-sdk.zip
           versions: {<: 19.0.0, '>=': 18.0.0, '!=': 18.0.2+0}
 
-  - name: josm-binary
+  - name: ant
     buildsystem: simple
     build-commands:
-      - install -D josm /app/bin/josm
-      - install -D josm.jar /app/bin/josm.jar
-      - install -D org.openstreetmap.josm.desktop /app/share/applications/org.openstreetmap.josm.desktop
-      - install -D org.openstreetmap.josm.appdata.xml /app/share/metainfo/org.openstreetmap.josm.appdata.xml
-      - install -D org.openstreetmap.josm.png /app/share/icons/hicolor/512x512/apps/josm.png
-
+      - ./bootstrap.sh
+      - ./build.sh -Ddist.dir=/app/ant dist-lite
+    cleanup:
+      - '*'
     sources:
+      - type: archive
+        url: https://downloads.apache.org/ant/source/apache-ant-1.10.18-src.tar.xz
+        sha512: 6749e9926996462f4c8934188f4d93a8f7accc38b6401567aef04d77ff6c253d501817c359b6e00bd89335ece0d1c992e92ba68937f2f2b4293049c0253fa57a
+        x-checker-data:
+          type: html
+          url: https://downloads.apache.org/ant/source/
+          version-pattern: apache-ant-(1\.10\.\d+)-src\.tar\.xz
+          url-template: https://downloads.apache.org/ant/source/apache-ant-$version-src.tar.xz
+
+  - name: josm
+    buildsystem: simple
+    build-options:
+      prepend-path: /app/ant/bin
+    build-commands:
+      - sed -i 's|root="https://josm.openstreetmap.de/repository/public/"|root="file://${ivy.settings.dir}/offline-repo"|' ivysettings.xml
+      - grep -q 'file://' ivysettings.xml
+      - ant -DnoErrorProne=true dist
+      - install -D dist/josm-custom.jar /app/bin/josm.jar
+      - install -D josm /app/bin/josm
+      - install -D native/linux/tested/usr/share/applications/org.openstreetmap.josm.desktop /app/share/applications/org.openstreetmap.josm.desktop
+      - install -D native/linux/tested/usr/share/icons/hicolor/512x512/apps/org.openstreetmap.josm.png /app/share/icons/hicolor/512x512/apps/josm.png
+      - install -D org.openstreetmap.josm.appdata.xml /app/share/metainfo/org.openstreetmap.josm.appdata.xml
+    sources:
+      - type: git
+        url: https://github.com/JOSM/josm.git
+        commit: 842f40d47c58cff37433f120be21a0366ad39427
+
+      - generated-maven-sources.json
+
+      - type: file
+        url: https://josm.openstreetmap.de/repository/public/org/apache/ivy/ivy/2.5.3/ivy-2.5.3.jar
+        sha256: 9502aa5aabf0b1484924a13ef4b5d24f121f7f91aab6768f11cc9d0906c0803b
+        dest: tools/ivy
+
+      - type: file
+        path: REVISION.XML
+
       - type: file
         path: org.openstreetmap.josm.appdata.xml
 
       - type: file
-        url: https://josm.openstreetmap.de/export/17428/josm/trunk/native/linux/tested/usr/share/icons/hicolor/512x512/apps/org.openstreetmap.josm.png
-        sha256: 2a12b004d0711bbc9052a11ddfa44dfb3417068ef451714b7728c155fd854457
-
-      - type: file
-        url: https://josm.openstreetmap.de/export/18402/josm/trunk/native/linux/tested/usr/share/applications/org.openstreetmap.josm.desktop
-        sha256: e3da3e4075f9ca804cd1f7c077a60689016247d4de64d0b046311a537c24e51a
-        x-checker-data:
-          type: html
-          url: https://josm.openstreetmap.de/browser/josm/trunk/native/linux/tested/usr/share/applications/org.openstreetmap.josm.desktop
-          version-pattern: /changeset/(\d+)/josm/trunk/native/linux/tested/usr/share/applications/org.openstreetmap.josm.desktop
-          url-template: https://josm.openstreetmap.de/export/$version/josm/trunk/native/linux/tested/usr/share/applications/org.openstreetmap.josm.desktop
-
-      - type: file
-        url: https://josm.openstreetmap.de/export/19637/josm/trunk/native/linux/tested/usr/bin/josm
-        sha512: 622d61df033f3968f72351d4d56afdecca7026a37e9ff60337b29912cd1c8f27240b87217d8edd14ec67ac6b43bd0f44f6d12cbd0db100829170e27b1c2fefe2
-        x-checker-data:
-          type: html
-          url: https://josm.openstreetmap.de/browser/josm/trunk/native/linux/tested/usr/bin/josm
-          version-pattern: /changeset/(\d+)/josm/trunk/native/linux/tested/usr/bin/josm
-          url-template: https://josm.openstreetmap.de/export/$version/josm/trunk/native/linux/tested/usr/bin/josm
-
-      - type: patch
-        path: josm.patch
-
-      - type: file
-        url: https://josm.openstreetmap.de/download/josm-snapshot-19700.jar
-        sha256: b35f7a1933266b931abd9bece07d3c2ec49a267af471aea5e70b0ad09c2dee46
-        dest-filename: josm.jar
+        url: https://josm.openstreetmap.de/export/19613/josm/trunk/native/linux/tested/usr/bin/josm
+        sha512: 7122f0512d4f0f3650fe6e8a82d36e8112f3918e62a6ec9b5a0a79cf21278be792fd1e96f227c7cb12f4c9db0c485612be46991f8e158efc6da854b5fc0cc5ea
         x-checker-data:
           type: html
           url: https://josm.openstreetmap.de/tested
           version-pattern: (\d+)
-          url-template: https://josm.openstreetmap.de/download/josm-snapshot-$version.jar
+          url-template: https://josm.openstreetmap.de/export/$version/josm/trunk/native/linux/tested/usr/bin/josm
           is-main-source: true
+
+      - type: patch
+        path: josm.patch

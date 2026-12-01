@@ -204,20 +204,6 @@
     },
     {
         "type": "file",
-        "url": "https://josm.openstreetmap.de/repository/public/com/formdev/svgSalamander/1.1.4/svgSalamander-1.1.4-sources.jar",
-        "sha256": "dc399ed0adcfc94e57dc8daf5dcf5d6914c427dfa38e9d93fcc6eafeba5e8fdb",
-        "dest": "offline-repo/com/formdev/svgSalamander/1.1.4",
-        "dest-filename": "svgSalamander-1.1.4-sources.jar"
-    },
-    {
-        "type": "file",
-        "url": "https://josm.openstreetmap.de/repository/public/com/formdev/svgSalamander/1.1.4/svgSalamander-1.1.4.pom",
-        "sha256": "9dd4560623ba4b51139a0dc49daac88cbe5d248cd482b3f3a0b25f619bad52f9",
-        "dest": "offline-repo/com/formdev/svgSalamander/1.1.4",
-        "dest-filename": "svgSalamander-1.1.4.pom"
-    },
-    {
-        "type": "file",
         "url": "https://josm.openstreetmap.de/repository/public/com/ginsberg/junit5-system-exit/2.0.2/junit5-system-exit-2.0.2.jar",
         "sha256": "ca09b81fcd3e531d949e3a266557d8dc31e34b7b6e5ad85db12d0b89d7d10d7d",
         "dest": "offline-repo/com/ginsberg/junit5-system-exit/2.0.2",
@@ -320,6 +306,13 @@
         "sha256": "ceb72b9264c836b1d1752231792bebcef79e25da27d9d3a6c7445316859ae483",
         "dest": "offline-repo/com/github/spotbugs/spotbugs-annotations/4.9.8",
         "dest-filename": "spotbugs-annotations-4.9.8.pom"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/com/github/weisj/jsvg/2.1.0/jsvg-2.1.0-sources.jar",
+        "sha256": "6616050e4b185d5a7313f8ea9f4c5446a1d26ac880e1c35cccf44c9176bbd866",
+        "dest": "offline-repo/com/github/weisj/jsvg/2.1.0",
+        "dest-filename": "jsvg-2.1.0-sources.jar"
     },
     {
         "type": "file",
@@ -1720,6 +1713,13 @@
         "sha256": "000dd616298aebd21a9d5731874df083d7298424b91e037b73cbdd07ebc83e0e",
         "dest": "offline-repo/org/jboss/jboss-parent/36",
         "dest-filename": "jboss-parent-36.pom"
+    },
+    {
+        "type": "file",
+        "url": "https://josm.openstreetmap.de/repository/public/org/jetbrains/annotations/24.1.0/annotations-24.1.0-sources.jar",
+        "sha256": "0590a3ec06b522b4aae684ddb63c063cd11bd547fd9baaa5e71f6b020e2a7df4",
+        "dest": "offline-repo/org/jetbrains/annotations/24.1.0",
+        "dest-filename": "annotations-24.1.0-sources.jar"
     },
     {
         "type": "file",

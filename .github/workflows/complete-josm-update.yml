@@ -1,0 +1,74 @@
+name: Complete JOSM update
+on:
+  pull_request:
+    types: [opened, reopened, synchronize]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  # The external data checker only bumps the launcher URL, so a flathubbot PR
+  # leaves everything derived from the JOSM revision stale. This job pins the
+  # matching JOSM commit and Ivy jar, regenerates the offline Maven sources and
+  # REVISION.XML, and pushes the result to the PR branch (complete-update.sh).
+  complete:
+    # Bot branches (update-master-*) live in this repository; a fork PR could not be pushed to.
+    if: >-
+      github.event_name == 'workflow_dispatch' ||
+      (github.event.pull_request.user.login == 'flathubbot' &&
+       github.event.pull_request.head.repo.full_name == github.repository)
+    # One run per PR branch; a newer bot push supersedes a running one
+    concurrency:
+      group: complete-${{ github.head_ref || github.ref_name }}
+      cancel-in-progress: true
+    runs-on: ubuntu-latest
+    env:
+      # Before the upstream merge these point at the fork, afterwards at upstream.
+      # Fork branch maven-generator: upstream 9d86d33 plus the maven generator commits.
+      GENERATOR_REPO: https://github.com/muelli/flatpak-builder-tools.git
+      GENERATOR_SHA: cf5d6b6ae2507039b867b2da65a8bbee5f4667f4
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.head_ref || github.ref_name }}
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+      - run: sudo apt-get update && sudo apt-get install -y ant
+      - run: ./complete-update.sh
+
+  # Builds the manifest and smoke tests the result; a failure here should block
+  # the merge. flatpak-builder-lint findings are only reported as warnings.
+  verify:
+    needs: complete
+    # Also runs when `complete` was skipped (PRs that are not from the bot)
+    if: ${{ !cancelled() && needs.complete.result != 'failure' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          # After `complete` this is the commit it pushed
+          ref: ${{ github.head_ref || github.ref_name }}
+      - name: Install tooling
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y flatpak flatpak-builder jq xvfb imagemagick curl
+          flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo
+          flatpak install --user -y --noninteractive flathub org.flatpak.Builder
+      - name: Build
+        run: flatpak-builder --user --install-deps-from=flathub --disable-rofiles-fuse --force-clean build-dir org.openstreetmap.josm.yaml
+      - name: Smoke test
+        run: ./smoke-test.sh build-dir/files/bin smoke-out
+      - name: Upload smoke test output
+        if: ${{ !cancelled() }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: smoke-out
+          path: smoke-out
+          if-no-files-found: ignore
+      - name: Lint (warnings only)
+        if: ${{ !cancelled() }}
+        run: ./lint.sh

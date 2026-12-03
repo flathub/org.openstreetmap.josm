@@ -1,46 +1,34 @@
 #!/usr/bin/env bash
 # Needs mikefarah yq v4 (preinstalled on GitHub runners), not the Python yq.
-# Completes a bot PR that bumped the JOSM launcher URL to a new revision:
-# pins the matching git commit and the Ivy jar JOSM asks for, regenerates the
-# offline Maven sources and rewrites REVISION.XML.
+# Completes a bot PR that bumped the JOSM git tag (NNNNN-tested) and commit:
+# pins the Ivy jar JOSM asks for, regenerates the offline Maven sources and
+# rewrites REVISION.XML.
 set -euo pipefail
 
 : "${GENERATOR_REPO:?}"
 : "${GENERATOR_SHA:?}"
 MANIFEST="${MANIFEST:-org.openstreetmap.josm.yaml}"
-MIRROR="${MIRROR:-https://github.com/JOSM/josm.git}"
-RETRIES="${RETRIES:-6}"
-RETRY_WAIT="${RETRY_WAIT:-300}"
 ROOT="$(pwd)"
 WORK="$(mktemp -d)"
 trap 'rm -rf "$WORK"' EXIT
 
-# 1. Revision from the launcher URL versus REVISION.XML
-REV="$(yq '.modules[] | select(.name == "josm") | .sources[] | select(tag == "!!map") | select(.url | test("/native/linux/tested/usr/bin/josm$")) | .url' "$MANIFEST" \
-  | sed -nE 's#.*/export/([0-9]+)/.*#\1#p')"
-[[ "$REV" =~ ^[0-9]+$ ]] || { echo "Cannot read revision from $MANIFEST" >&2; exit 1; }
+# 1. Tag and commit pinned by the bot versus REVISION.XML
+JOSM_SRC='.modules[] | select(.name == "josm") | .sources[] | select(tag == "!!map") | select(.type == "git")'
+TAG="$(yq "$JOSM_SRC | .tag" "$MANIFEST")"
+COMMIT="$(yq "$JOSM_SRC | .commit" "$MANIFEST")"
+[[ "$TAG" =~ ^([0-9]+)-tested$ ]] || { echo "Cannot read revision from tag '${TAG}' in $MANIFEST" >&2; exit 1; }
+REV="${BASH_REMATCH[1]}"
+[[ "$COMMIT" =~ ^[0-9a-f]{40}$ ]] || { echo "Cannot read commit from $MANIFEST" >&2; exit 1; }
 CURRENT="$(sed -nE 's#.*<commit revision="([0-9]+)".*#\1#p' REVISION.XML)"
 if [[ "$REV" == "$CURRENT" ]]; then
   echo "Already at r${REV}"
   exit 0
 fi
 
-# 2. Find the mirror commit, the git mirror lags behind SVN
-git clone --quiet --filter=blob:none --no-checkout "$MIRROR" "$WORK/josm"
-COMMIT=""
-for ((try = 1; try <= RETRIES; try++)); do
-  COMMIT="$(git -C "$WORK/josm" log -1 --format=%H --grep="@${REV} " origin/HEAD)"
-  [[ -n "$COMMIT" ]] && break
-  if ((try < RETRIES)); then
-    echo "r${REV} not in the mirror yet (try ${try}/${RETRIES}), waiting ${RETRY_WAIT}s"
-    sleep "$RETRY_WAIT"
-    git -C "$WORK/josm" fetch --quiet origin
-  fi
-done
-if [[ -z "$COMMIT" ]]; then
-  echo "r${REV} did not appear in ${MIRROR} after $((RETRIES * RETRY_WAIT / 60)) minutes" >&2
-  exit 1
-fi
+# 2. The tag must point at the pinned commit
+git clone --quiet --filter=blob:none --no-checkout "$(yq "$JOSM_SRC | .url" "$MANIFEST")" "$WORK/josm"
+TAGGED="$(git -C "$WORK/josm" rev-parse "refs/tags/${TAG}^{commit}")"
+[[ "$TAGGED" == "$COMMIT" ]] || { echo "Tag ${TAG} is ${TAGGED}, the manifest pins ${COMMIT}" >&2; exit 1; }
 COMMIT_DATE="$(git -C "$WORK/josm" log -1 --format=%ai "$COMMIT")"
 git -C "$WORK/josm" checkout --quiet "$COMMIT"
 
@@ -66,11 +54,7 @@ sed -i -E "/\/ivy-[^/]*\.jar\$/{n;s/(sha256: )[0-9a-f]{64}/\1${IVY_SHA}/}" "$MAN
 IVY_PINNED="$(yq '.modules[] | select(.name == "josm") | .sources[] | select(tag == "!!map") | select(.dest == "tools/ivy") | .url + " " + .sha256' "$MANIFEST")"
 [[ "$IVY_PINNED" == *"/ivy-${IVY_VER}.jar ${IVY_SHA}" ]] || { echo "Failed to pin Ivy ${IVY_VER} in $MANIFEST" >&2; exit 1; }
 
-# 6. Pin the commit and rewrite REVISION.XML
-# sed instead of yq -i, which would reformat the whole manifest
-sed -i -E "/url: https:\/\/github\.com\/JOSM\/josm\.git/{n;s/(commit: )[0-9a-f]{40}/\1${COMMIT}/}" "$MANIFEST"
-PINNED="$(yq '.modules[] | select(.name == "josm") | .sources[] | select(tag == "!!map") | select(.type == "git") | .commit' "$MANIFEST")"
-[[ "$PINNED" == "$COMMIT" ]] || { echo "Failed to pin $COMMIT in $MANIFEST" >&2; exit 1; }
+# 6. Rewrite REVISION.XML
 printf '<info><entry><commit revision="%s"><date>%s</date></commit></entry></info>\n' "$REV" "$COMMIT_DATE" > REVISION.XML
 
 # 7. Commit and push to the PR branch

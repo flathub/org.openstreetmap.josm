@@ -105,7 +105,12 @@ modules:
     sources:
       - type: git
         url: https://github.com/JOSM/josm.git
-        commit: 3081c84c72a3a2395800c3848ac0c337e15fb7be
+        tag: 19678-tested
+        commit: bdc651ba9185db66d751a9f81922a2a89ac486dc
+        x-checker-data:
+          type: git
+          tag-pattern: ^(\d+)-tested$
+          is-main-source: true
 
       - generated-maven-sources.json
 
@@ -123,12 +128,6 @@ modules:
       - type: file
         url: https://josm.openstreetmap.de/export/19637/josm/trunk/native/linux/tested/usr/bin/josm
         sha512: 622d61df033f3968f72351d4d56afdecca7026a37e9ff60337b29912cd1c8f27240b87217d8edd14ec67ac6b43bd0f44f6d12cbd0db100829170e27b1c2fefe2
-        x-checker-data:
-          type: html
-          url: https://josm.openstreetmap.de/tested
-          version-pattern: (\d+)
-          url-template: https://josm.openstreetmap.de/export/$version/josm/trunk/native/linux/tested/usr/bin/josm
-          is-main-source: true
 
       - type: patch
         path: josm.patch

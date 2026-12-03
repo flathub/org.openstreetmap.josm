@@ -105,8 +105,8 @@ modules:
     sources:
       - type: git
         url: https://github.com/JOSM/josm.git
-        tag: 19678-tested
-        commit: bdc651ba9185db66d751a9f81922a2a89ac486dc
+        tag: 19700-tested
+        commit: 8eaa12a5643e0236a2dc7dfe2638853756422152
         x-checker-data:
           type: git
           tag-pattern: ^(\d+)-tested$

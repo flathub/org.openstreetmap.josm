@@ -36,6 +36,10 @@
   <url type="vcs-browser">https://josm.openstreetmap.de/browser</url>
 
   <releases>
+    <release version="19700" date="2026-11-21">
+      <url type="details">https://github.com/JOSM/josm/releases/tag/19700-tested</url>
+      <description></description>
+    </release>
     <release version="19613" date="2026-08-12">
       <description/>
     </release>

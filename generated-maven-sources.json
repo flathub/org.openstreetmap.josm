@@ -253,17 +253,17 @@
     },
     {
         "type": "file",
-        "url": "https://josm.openstreetmap.de/repository/public/com/github/spotbugs/spotbugs-annotations/4.8.4/spotbugs-annotations-4.8.4.jar",
-        "sha256": "baa8208c3a16d4bc08eb3717e295604154f1c12bf9fe547799ed8bae325f2718",
-        "dest": "offline-repo/com/github/spotbugs/spotbugs-annotations/4.8.4",
-        "dest-filename": "spotbugs-annotations-4.8.4.jar"
+        "url": "https://josm.openstreetmap.de/repository/public/com/github/spotbugs/spotbugs-annotations/4.1.4/spotbugs-annotations-4.1.4.jar",
+        "sha256": "f4d784f99c40cd7240cc36cd9288ff89e03b00681f282ee7cca2348e364ce0a1",
+        "dest": "offline-repo/com/github/spotbugs/spotbugs-annotations/4.1.4",
+        "dest-filename": "spotbugs-annotations-4.1.4.jar"
     },
     {
         "type": "file",
-        "url": "https://josm.openstreetmap.de/repository/public/com/github/spotbugs/spotbugs-annotations/4.8.4/spotbugs-annotations-4.8.4.pom",
-        "sha256": "a08a2b55726178d971c10f0cd7c3b71f3625c1c0ba992d629f000057c7dabb5e",
-        "dest": "offline-repo/com/github/spotbugs/spotbugs-annotations/4.8.4",
-        "dest-filename": "spotbugs-annotations-4.8.4.pom"
+        "url": "https://josm.openstreetmap.de/repository/public/com/github/spotbugs/spotbugs-annotations/4.1.4/spotbugs-annotations-4.1.4.pom",
+        "sha256": "96b2d4a3a7849b265a03042c88e4ae2aebea1e49de575eb60e2932792af0eb92",
+        "dest": "offline-repo/com/github/spotbugs/spotbugs-annotations/4.1.4",
+        "dest-filename": "spotbugs-annotations-4.1.4.pom"
     },
     {
         "type": "file",
@@ -1478,17 +1478,17 @@
     },
     {
         "type": "file",
-        "url": "https://josm.openstreetmap.de/repository/public/org/jmockit/jmockit/1.50/jmockit-1.50.jar",
-        "sha256": "85223f0446d30c399eda2186e2b370829efa22cc5fc47de540792bd07143cc87",
-        "dest": "offline-repo/org/jmockit/jmockit/1.50",
-        "dest-filename": "jmockit-1.50.jar"
+        "url": "https://josm.openstreetmap.de/repository/public/org/jmockit/jmockit/1.49.a/jmockit-1.49.a.jar",
+        "sha256": "fb59c8d5482167e4835bbf2d095e1199ef900539b36c642daad6a181fca73e43",
+        "dest": "offline-repo/org/jmockit/jmockit/1.49.a",
+        "dest-filename": "jmockit-1.49.a.jar"
     },
     {
         "type": "file",
-        "url": "https://josm.openstreetmap.de/repository/public/org/jmockit/jmockit/1.50/jmockit-1.50.pom",
-        "sha256": "8f7a55f670ea92b5af02a7023def793b665bdc2017c8710bdb5add7d18bf60e0",
-        "dest": "offline-repo/org/jmockit/jmockit/1.50",
-        "dest-filename": "jmockit-1.50.pom"
+        "url": "https://josm.openstreetmap.de/repository/public/org/jmockit/jmockit/1.49.a/jmockit-1.49.a.pom",
+        "sha256": "daced3b527e55c4aa3cd5658d34fa715a7bb8fb8c6525134ce1459f8fc846dff",
+        "dest": "offline-repo/org/jmockit/jmockit/1.49.a",
+        "dest-filename": "jmockit-1.49.a.pom"
     },
     {
         "type": "file",

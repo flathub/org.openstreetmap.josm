@@ -6,9 +6,9 @@ on:
 permissions:
   contents: write
 jobs:
-  # The external data checker only bumps the launcher URL, so a flathubbot PR
-  # leaves everything derived from the JOSM revision stale. This job pins the
-  # matching JOSM commit and Ivy jar, regenerates the offline Maven sources and
+  # The external data checker only bumps the JOSM git tag and commit, so a
+  # flathubbot PR leaves everything derived from the JOSM revision stale. This
+  # job pins the Ivy jar JOSM asks for, regenerates the offline Maven sources and
   # REVISION.XML, and pushes the result to the PR branch (complete-update.sh).
   complete:
     # Bot branches (update-master-*) live in this repository; a fork PR could not be pushed to.

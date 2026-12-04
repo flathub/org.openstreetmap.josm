@@ -97,7 +97,17 @@ modules:
       - sed -i 's|root="https://josm.openstreetmap.de/repository/public/"|root="file://${ivy.settings.dir}/offline-repo"|' ivysettings.xml
       - grep -q 'file://' ivysettings.xml
       - ant -DnoErrorProne=true dist
-      - install -D dist/josm-custom.jar /app/bin/josm.jar
+      # Ship the class tree as loose files, so OSTree can deduplicate what did not change
+      # between releases. josm.jar is only a stub: it keeps the manifest of the real jar
+      # (main class, Add-Opens, Add-Exports are honoured for the main jar only) and
+      # points its class path at the tree.
+      - install -d /app/share/josm
+      - cp -r build/. /app/share/josm/
+      - chmod -R u=rwX,go=rX /app/share/josm
+      - unzip -p dist/josm-custom.jar META-INF/MANIFEST.MF | tr -d '\r' | sed '/^$/d' > stub.mf
+      - "echo 'Class-Path: ../share/josm/' >> stub.mf"
+      - mkdir -p /app/bin && $JAVA_HOME/bin/jar --create --file /app/bin/josm.jar --manifest stub.mf
+      - "unzip -p /app/bin/josm.jar META-INF/MANIFEST.MF | tr -d '\\r' | grep -q '^Class-Path: ../share/josm/$'"
       - install -D josm /app/bin/josm
       - install -D native/linux/tested/usr/share/applications/org.openstreetmap.josm.desktop /app/share/applications/org.openstreetmap.josm.desktop
       - install -D native/linux/tested/usr/share/icons/hicolor/512x512/apps/org.openstreetmap.josm.png /app/share/icons/hicolor/512x512/apps/josm.png

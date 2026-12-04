@@ -49,7 +49,10 @@ jobs:
       contents: read
     steps:
       - uses: actions/checkout@v4
+        id: checkout
         with:
+          # PRs from forks live in the fork, not in this repository
+          repository: ${{ github.event.pull_request.head.repo.full_name || github.repository }}
           # After `complete` this is the commit it pushed
           ref: ${{ github.head_ref || github.ref_name }}
       - name: Install tooling
@@ -63,12 +66,12 @@ jobs:
       - name: Smoke test
         run: ./smoke-test.sh build-dir/files/bin smoke-out
       - name: Upload smoke test output
-        if: ${{ !cancelled() }}
+        if: ${{ !cancelled() && steps.checkout.outcome == 'success' }}
         uses: actions/upload-artifact@v4
         with:
           name: smoke-out
           path: smoke-out
           if-no-files-found: ignore
       - name: Lint (warnings only)
-        if: ${{ !cancelled() }}
+        if: ${{ !cancelled() && steps.checkout.outcome == 'success' }}
         run: ./lint.sh

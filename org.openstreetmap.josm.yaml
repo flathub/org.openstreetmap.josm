@@ -34,12 +34,16 @@ modules:
     buildsystem: simple
     build-commands:
       - /usr/lib/sdk/openjdk21/install.sh
+      # Class data sharing archive for heaps above 32 GB, where compressed oops are off.
+      # Without it the JVM just starts without sharing.
+      - rm -f /app/jre/lib/server/classes_nocoops.jsa
 
   - name: openjfx
     buildsystem: simple
     build-commands:
       - mkdir -p /app/share/openjfx
-      - cp -r ./ /app/share/openjfx
+      # Everything but src.zip
+      - cp -r lib legal /app/share/openjfx/
     sources:
       - type: archive
         url: https://download2.gluonhq.com/openjfx/18.0.2/openjfx-18.0.2_linux-aarch64_bin-sdk.zip
